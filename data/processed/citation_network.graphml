@@ -1,0 +1,1525 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="node" attr.name="kw" attr.type="string"/>
+<key id="d3" for="node" attr.name="cites" attr.type="long"/>
+<key id="d2" for="node" attr.name="year" attr.type="long"/>
+<key id="d1" for="node" attr.name="in_corpus" attr.type="boolean"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="tien|2022|study on improving emission conversion e">
+  <data key="d0">Tien N.D. (2022). Study on improving emission conversion efficiency of three-way catalyst equipped in carbur</data>
+  <data key="d1">True</data>
+  <data key="d2">2022</data>
+  <data key="d3">5</data>
+  <data key="d4">after treatment;after treatment system;air supplement;carburetor;catalyst;catalytic converter;clean air;conversion efficiency;effective solution;exhaust gase;exhaust system;fuel injection engine;metabolism;motorcycle;oxidation environment;oxygen supply;three way catalyst;three way catalytic converter;treatment system</data>
+</node>
+<node id="kre|2024|fuel saving effect and performance of ve">
+  <data key="d0">Kreß J. (2024). Fuel saving effect and performance of velocity control for modern combustion-powered scoot</data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">2</data>
+  <data key="d4">alternative restricting;carbon dioxide;co 2 emission;combustion;control system;emission control;emission reduction;european parliament;fuel economy;fuel saving;motorcycle powertrain;operating point;performance;restriction method;throttle by wire;velocity control</data>
+</node>
+<node id="schurl|2025|overcoming challenges in motorcycle exha">
+  <data key="d0">Schurl S. (2025). Overcoming Challenges in Motorcycle Exhaust Flow Measurement: A Study on Measurement Accur</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">emission testing;engine cylinder;engine load;engine speed;exhaust flow;exhaust flow measurement;exhaust mass;flow measurement;flow meter;flowmeter;mass flow measurement;motorcycle;pulsatile flow;real driving;systematic effect</data>
+</node>
+<node id="mien|2019|a new method to control fuel saving eco ">
+  <data key="d0">Miên T.L. (2019). A new method to control fuel-saving eco-motorbike at the competition “honda 2018 fuel-savi</data>
+  <data key="d1">True</data>
+  <data key="d2">2019</data>
+  <data key="d3">3</data>
+  <data key="d4">eco driving;eco engine;efficiency fuel driving;electronic fuel injection;fuel saving</data>
+</node>
+<node id="fujiwara|2025|model based calibration of ecu for small">
+  <data key="d0">Fujiwara H. (2025). Model-Based Calibration of ECU for Small Motorcycles</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">air cooled engine;air engine;calibration;control maps;control parameter;data acquisition;emission regulation;engine power output;ignition timing;mass production;model based calibration;motorcycle;performance;temperature condition</data>
+</node>
+<node id="yao|2017|investigating criteria and organic air p">
+  <data key="d0">Yao Y.-C. (2017). Investigating criteria and organic air pollutant emissions from motorcycles by using vario</data>
+  <data key="d1">True</data>
+  <data key="d2">2017</data>
+  <data key="d3">11</data>
+  <data key="d4">acetaldehyde;air pollutant emission;air pollution;air toxic;benzene toluene ethylbenzene and xylene;carbonyl compound;chassis dynamometer;diesel engine;dynamometer;emission control;engine;ethanol;ethanol gasoline blend;europe;fluid injection;formaldehyde;fuel;fuel consumption;fuel injection;fuel injection engine;fuel injection motorcycle;fuel purification;gasoline;motorcycle;organic air toxic;organic compound;organic pollutant;pollution;reduction potential;renewable energie;renewable energy;renewable resource;small capacity engine;toxic substance;transport vehicle;volatile organic compound</data>
+</node>
+<node id="agarwal|2020|development of port fuel injected methan">
+  <data key="d0">Agarwal T. (2020). Development of port fuel injected methanol (M85)-fuelled two-wheeler for sustainable trans</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">11</data>
+  <data key="d4">advanced spark timing;carbon monoxide;chassis dynamometer;combustion technique;comparative analysis;control system;dynamometer;ecu calibration;electronic control unit;electronic fuel injection;engine;environmental pollution;exhaust emission;fuel purification;gasoline;maximum vehicle speed;methanol;performance;sustainable transport</data>
+</node>
+<node id="dinh|2020|study on performance enhancement and emi">
+  <data key="d0">Dinh T. (2020). Study on performance enhancement and emission reduction of used carburetor motorcycles fue</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">17</data>
+  <data key="d4">alternative fuel;bio ethanol;carburetor;developing countrie;emission control;emission reduction;energy utilization;ethanol;ethanol fuel blend;exhaust emission;experimental research;flexible fuel vehicle;fuel injection;fuel supply system;gasoline;gasoline ethanol blend;motorcycle;performance;performance enhancement;specific energy consumption</data>
+</node>
+<node id="zhuang|2018|lean burn performance of a spark ignitio">
+  <data key="d0">Zhuang Y. (2018). Lean Burn Performance of a Spark Ignition Engine with an Ethanol-Gasoline Dual Injection S</data>
+  <data key="d1">True</data>
+  <data key="d2">2018</data>
+  <data key="d3">17</data>
+  <data key="d4">combination effect;computer aided design;direct injection;dual injection;dual injection system;engine;engine cylinder;ethanol;gasoline;intake valve;intake valve closing;its application;lean combustion limit;mixture quality;single cylinder</data>
+</node>
+<node id="komaro|2020|analysis of engine fuel injection system">
+  <data key="d0">Komaro M. (2020). Analysis of engine fuel injection systems in 2014 bj type 2 motorcycle</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">1</data>
+  <data key="d4">economic;electronic fuel injection;engine speed;fuel consumption;ideal fuel;spray duration</data>
+</node>
+<node id="pellizzaro|2022|impacts of methanol blended fuels on emi">
+  <data key="d0">Pellizzaro Batalha G. (2022). Impacts of methanol blended fuels on emissions and operating performance of two-wheelers</data>
+  <data key="d1">True</data>
+  <data key="d2">2022</data>
+  <data key="d3">3</data>
+  <data key="d4">blended fuel;combustion;combustion pro cess;comparison standard;efficiency;emission performance;engine;four stroke;gas station;gasoline;methanol;methanol fuel;nitrogen oxide;operating performance;oxygen;pure methanol;pure oxygen;two-wheeler</data>
+</node>
+<node id="bosi|2020|experimental analysis on the effects of ">
+  <data key="d0">Bosi L. (2020). Experimental Analysis on the Effects of Passive Prechambers on a Small 2-Stroke Low-Pressu</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">10</data>
+  <data key="d4">cycle to cycle variation;direct injection;fuel;high pressure direct injection;ignition;in cylinder pressure;incomplete combustion;internal combustion engine;lean flammability limit;low pressure direct injection;mean effective pressure;mixture;orifice;powertrain;supersonic aerodynamic;un burnt hydrocarbon</data>
+</node>
+<node id="chen|2020|newer generation of scooters  polychlori">
+  <data key="d0">Chen H.-H. (2020). Newer generation of scooters: Polychlorinated dibenzo-p-dioxin and dibenzofuran and polych</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">6</data>
+  <data key="d4">carburetor;chlorinated congener;de novo synthesis;electronic fuel injection;emission control;emission standard;equipment;exhaust system;inhibition;on board diagnostic system;on-board diagnostics;organic pollutant;pcbs;pcdd;pcdd fs;pcdf;polychlorinated biphenyl;polychlorinated dibenzo p dioxin and dibenzofuran;printed circuit board;reduction;regulated pollutant;scooter;traffic emission;vehicle</data>
+</node>
+<node id="duc|2018|study on performance enhancement and emi">
+  <data key="d0">Duc K.N. (2018). Study on performance enhancement and emission reduction of used fuel-injected motorcycles </data>
+  <data key="d1">True</data>
+  <data key="d2">2018</data>
+  <data key="d3">44</data>
+  <data key="d4">bi fuel;bioga;computer software;control system;cycle transport;diesel engine;electronic control unit;emission control;exhaust emission;experimental study;flexible vehicle;fluid injection;fuel;fuel consumption;fuel injection;fuel purification;fuel supply system;fuel system;gasoline;liquefied petroleum gas;motorcycle;performance assessment;performance enhancement;petroleum hydrocarbon;simulation process;specific fuel consumption;viet nam</data>
+</node>
+<node id="purwanto|2023|study on the addition of a swirling vane">
+  <data key="d0">Purwanto W. (2023). Study on the Addition of A Swirling Vane to Spark Ignition Engines Fueled by Gasoline and </data>
+  <data key="d1">True</data>
+  <data key="d2">2023</data>
+  <data key="d3">19</data>
+  <data key="d4">bioethanol;carburetor;ethanol gasoline;performance;swirling vane</data>
+</node>
+<node id="outapa|2017|dynamic air toxic emission factor of mot">
+  <data key="d0">Outapa P. (2017). Dynamic air toxic emission factor of motorcycles in Bangkok, Thailand</data>
+  <data key="d1">True</data>
+  <data key="d2">2017</data>
+  <data key="d3">6</data>
+  <data key="d4">air toxic emission;dynamic emission factor;gasohol emission;motorcycle</data>
+</node>
+<node id="agarwal|2023|methanol  m85  port fuel injected spark ">
+  <data key="d0">Agarwal A. (2023). Methanol (M85) Port-Fuel-Injected Spark Ignition Motorcycle Engine Development - Part 2: D</data>
+  <data key="d1">True</data>
+  <data key="d2">2023</data>
+  <data key="d3">5</data>
+  <data key="d4">blending;carbon dioxide;carbon monoxide;catalytic converter;chassis;chassis dynamometer;driving cycle;dynamometer;electronic control unit;fuel injection;gasoline;gasoline fueled motorcycle;hydrocarbon;idc;m85;methanol;motorcycle;nitric oxide;performance;physicochemical propertie;servomechanism;spark ignition engine;transient emission;transient operation</data>
+</node>
+<node id="nghia|2025|comparative analysis of gasoline and bio">
+  <data key="d0">Nghia N.T. (2025). Comparative Analysis of Gasoline and Biofuel Impacts on the Performance, Emissions, and We</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">3</data>
+  <data key="d4">biofuel;e10;exhaust emission;motorcycle;wear</data>
+</node>
+<node id="mateo|2025|nipa based bioethanol as a renewable pur">
+  <data key="d0">Mateo N.E.R. (2025). Nipa-based bioethanol as a renewable pure engine fuel: A preliminary performance testing a</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">8</data>
+  <data key="d4">alternative energy;bio ethanol;biofuel;carbon quantification;clean energy;engine fuel;ethanol;nipa based bioethanol;nipa carbon footprint;nipa ethanol;performance testing;renewable</data>
+</node>
+<node id="syahrullah|2016|optimization and prediction of motorcycl">
+  <data key="d0">Syahrullah L.O.I. (2016). Optimization and prediction of motorcycle injection system performance with feed-forward b</data>
+  <data key="d1">True</data>
+  <data key="d2">2016</data>
+  <data key="d3">4</data>
+  <data key="d4">artificial neural network;back propagation;ignition timing;optimization</data>
+</node>
+<node id="khurd|2020|scavenging of two stroke petrol engine b">
+  <data key="d0">Khurd S.N. (2020). Scavenging of two stroke petrol engine by using secondary air injection system</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">0</data>
+  <data key="d4">bsfc;comparative analysis;dai;direct injection;experimental investigation;pay load capacity;performance and emission;rate of production;scavenging;secondary air injection;single cylinder;smoke;two stroke engine;two stroke s i engine</data>
+</node>
+<node id="teja|2024|a comparative study of methanol gasoline">
+  <data key="d0">Teja R. (2024). A Comparative Study of Methanol-Gasoline Blends on Performance and Emissions on BS-IV and </data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">2</data>
+  <data key="d4">alternative fuel;carbon dioxide;carbon emission;comparative analyze;comparative studie;dynamometer;emission characteristic;gasoline;low concentration;methanol;methanol fuel;methanol gasoline blend;performance;performance and emission;performance characteristic;two-wheeler</data>
+</node>
+<node id="duy|2021|real time driving cycle measurements of ">
+  <data key="d0">Duy V.N. (2021). Real-time driving cycle measurements of fuel consumption and pollutant emissions of a bi-f</data>
+  <data key="d1">True</data>
+  <data key="d2">2021</data>
+  <data key="d3">21</data>
+  <data key="d4">bi fuel;brake power;driving cycle;exhaust emission;fuel economy;fuel injection;gasoline;liquefied petroleum gas;measurement of;motorcycle;performance and emission;performance characteristic;pollution;real time;time driving;wheel</data>
+</node>
+<node id="arif|2024|analysis of gasoline engine exhaust emis">
+  <data key="d0">Arif A. (2024). Analysis of Gasoline Engine Exhaust Emissions Using a Hydrocarbon Crack System</data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4"></data>
+</node>
+<node id="valera|2021|feasibility assessment of methanol fueli">
+  <data key="d0">Valera H. (2021). Feasibility Assessment of Methanol Fueling in Two-Wheeler Engine Using 1-D Simulations</data>
+  <data key="d1">True</data>
+  <data key="d2">2021</data>
+  <data key="d3">4</data>
+  <data key="d4">1 d simulation;alternative fuel;coal combustion;computer aided design;computer software;crank angle degree;developing countrie;emission parameter;energy policy;engine;engine technology;environmental technology;exhaust gas temperature;feasibility assessment;fueling;gase;gasoline;gt power;in cylinder pressure;keyword two wheeler engine;methanol;municipal solid waste;nitrogen oxide;port fuel injection;waste incineration</data>
+</node>
+<node id="daemme|2016|the effect of fuel sulfur content on amm">
+  <data key="d0">Daemme L.C. (2016). The Effect of Fuel Sulfur Content on Ammonia, Aldehyde and Regulated Emissions Emitted fro</data>
+  <data key="d1">True</data>
+  <data key="d2">2016</data>
+  <data key="d3">2</data>
+  <data key="d4">aldehyde;ammonia;catalytic converter;catalytic efficiencie;chassis dynamometer;dynamometer;electronic fuel injection;fourier serie;fourier transform infrared spectrometer;fourier transform infrared spectroscopy;gasoline;motorcycle;nongovernmental organization;secondary particulate matter;sulfur;sulfur compound;three way catalytic converter;unregulated emission</data>
+</node>
+<node id="bagade|2023|non linear estimator design for air to f">
+  <data key="d0">Bagade M.J. (2023). Non Linear Estimator Design for Air to Fuel Ratio Measurement Using Neural Network Based A</data>
+  <data key="d1">True</data>
+  <data key="d2">2023</data>
+  <data key="d3">0</data>
+  <data key="d4">air to fuel ratio;air-fuel ratio;cost;data acquisition;engine parameter;lambda sensor;linear estimator;narrow band;network based approach;neural network;neural network model;non linear;oxygen sensor;recurrent neural network;vehicle</data>
+</node>
+<node id="lin|2023|effects of fuel injection system and exh">
+  <data key="d0">Lin S.-L. (2023). Effects of fuel injection system and exhaust gas catalytic treatments on PAH emissions fro</data>
+  <data key="d1">True</data>
+  <data key="d2">2023</data>
+  <data key="d3">2</data>
+  <data key="d4">air pollutant;carbon monoxide;catalysis;catalyst;catalytic converter;chemical method;combustion;electronic fuel injection;emission control;exhaust emission;gasoline;human;motorcycle;nitrogen oxide;oxidation;oxygen;oxygen sensor;pah;pahs;premixed fuel injection;secondary air;sensor;vehicle emission</data>
+</node>
+<node id="cruccolini|2018|experimental assessment of a pressure wa">
+  <data key="d0">Cruccolini V. (2018). Experimental Assessment of a Pressure Wave Charger for Motorcycle Engines</data>
+  <data key="d1">True</data>
+  <data key="d2">2018</data>
+  <data key="d3">3</data>
+  <data key="d4">engine;experimental assessment;impulse drum charger;intake manifold;motorcycle;pressure analysis;pressure wave;pressure wave charger;recalibration;spark ignition engine;thermal engineering</data>
+</node>
+<node id="iodice|2016|a numerical experimental approach to ass">
+  <data key="d0">Iodice P. (2016). A numerical-experimental approach to assess emission performance of new generation engines</data>
+  <data key="d1">True</data>
+  <data key="d2">2016</data>
+  <data key="d3">4</data>
+  <data key="d4">chassis dynamometer;cold start phase;emission model;motorcycle emission factor;si engine performance</data>
+</node>
+<node id="purwanto|2025|optimization of exhaust emissions on fi ">
+  <data key="d0">Purwanto W. (2025). Optimization of Exhaust Emissions on FI Motorcycle using Programmable ECU and Ethanol Mixt</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">1</data>
+  <data key="d4"></data>
+</node>
+<node id="rinaldini|2025|preliminary development of a novel 2 str">
+  <data key="d0">Rinaldini C.A. (2025). Preliminary Development of a Novel 2-Stroke Petrol Engine for a Hybrid Sport-Tourer Motorc</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">automobile engine;combustion;combustion engine;crankcase;crankshaft;cycle frequencie;cylinder configuration;down stream;electric component;engine cylinder;exhaust gase;exhaust system;fuel injection;high power output;hybrid electric powertrain;installed power;internal combustion;lubrication;machine design;motorcycle;petrol engine;powertrain;traction motor;two cylinder;valve</data>
+</node>
+<node id="panjaitan|2020|design of gain scheduled fuzzy pid contr">
+  <data key="d0">Panjaitan J.H.D. (2020). Design of Gain-Scheduled Fuzzy PID Controller for AFR Control System of SI-Based Motorcycl</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">5</data>
+  <data key="d4">air-fuel ratio;closed loop controller;controller;controlling process;electrical control unit;engine;fuel;fuel injection;fuzzy logic;fuzzy logic algorithm;fuzzy pid;fuzzy pid algorithm;fuzzy pid controller;gain scheduling;no load condition;open loop test data;spark ignition engine;three term control system;throttle opening</data>
+</node>
+<node id="elango|2023|numerical evaluation of fuel consumption">
+  <data key="d0">Elango P. (2023). Numerical Evaluation of Fuel Consumption and Transient Emissions of Different Hybrid Topol</data>
+  <data key="d1">True</data>
+  <data key="d2">2023</data>
+  <data key="d3">4</data>
+  <data key="d4">carbon dioxide;continuously variable transmission;control system;digital storage;emission model;fuel economy;gasoline;hybrid electric;hybrid topologie;network based;neural network;nitrogen oxide;power split;powertrain;regenerative braking;test cycle;topology;traction motor;transient emission;two-wheeler</data>
+</node>
+<node id="gaitan|2018|mixture formation and combustion evaluat">
+  <data key="d0">Gaitan P. (2018). Mixture Formation and Combustion Evaluation of a Motorcycle Engine Concept Equipped with O</data>
+  <data key="d1">True</data>
+  <data key="d2">2018</data>
+  <data key="d3">2</data>
+  <data key="d4">combustion;combustion pro cess;computational fluid dynamic;cyclic variation;economic and social effect;efficiency;emission legislation;engine cylinder;environmental impact;fuel;fuel injection;intake valve;layout consideration;mixture;mixture formation;motorcycle;performance;port fuel injection;thermodynamic loss</data>
+</node>
+<node id="firmansyah|2025|effect of injector timing variations usi">
+  <data key="d0">Firmansyah M.S. (2025). Effect of Injector Timing Variations Using a Programmable ECU on Exhaust Gas Emissions of </data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">1</data>
+  <data key="d4"></data>
+</node>
+<node id="dhital|2019|vocs emission characteristics in motorcy">
+  <data key="d0">Dhital N.B. (2019). VOCs emission characteristics in motorcycle exhaust with different emission control device</data>
+  <data key="d1">True</data>
+  <data key="d2">2019</data>
+  <data key="d3">39</data>
+  <data key="d4">carburetor motorcycle;emission control device;fuel injection motorcycle;ozone formation potential;volatile organic compound</data>
+</node>
+<node id="banis|2020|numerical evaluation of idle parameters ">
+  <data key="d0">Banis K. (2020). Numerical evaluation of idle parameters of novel throttle body for internal combustion eng</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">2</data>
+  <data key="d4">channel cross section;combustion;computational fluid dynamic;computational fluid dynamic analysis;constant pressure;fuel;fuel injection;internal combustion;internal combustion engine;manufacturing process;regional planning;simulation environment;spark ignition engine;throttle body;throttle opening</data>
+</node>
+<node id="oswald|2018|technologies to achieve future emission ">
+  <data key="d0">Oswald R. (2018). Technologies to Achieve Future Emission Legislations with Two Stroke Motorcycles</data>
+  <data key="d1">True</data>
+  <data key="d2">2018</data>
+  <data key="d3">5</data>
+  <data key="d4">air engine;automobile manufacture;catalytic converter;commerce;diesel engine;direct injection;emission legislation;emission regulation;exhaust system;high pressure direct injection;injection technology;internal combustion;laws and legislation;mixture;mixture preparation;modern development;motorcycle;oxidation catalyst</data>
+</node>
+<node id="winkler|2016|characterization of different injection ">
+  <data key="d0">Winkler F. (2016). Characterization of Different Injection Technologies for High Performance Two-Stroke Engin</data>
+  <data key="d1">True</data>
+  <data key="d2">2016</data>
+  <data key="d3">8</data>
+  <data key="d4">direct injection;direct injection technology;economic and social effect;engine;environmental requirement;environmental technology;exhaust aftertreatment;ignition;individual system;injection technology;low pressure direct injection;performance engine;university of technologie</data>
+</node>
+<node id="scrignoli|2022|development of a combustion system for a">
+  <data key="d0">Scrignoli F. (2022). Development of a Combustion System for a New Generation of 2-Stroke Spark Ignition Engines</data>
+  <data key="d1">True</data>
+  <data key="d2">2022</data>
+  <data key="d3">1</data>
+  <data key="d4">cfd simulation;combustion system;diesel engine;direct injection;engine piston;exhaust emission;high power;ignition;injection system;manufacture;manufacturing cost;optimisation;power to weight ratio;spark ignition engine;thermal efficiency</data>
+</node>
+<node id="sahu|2024|experimental study on performance and em">
+  <data key="d0">Sahu Y. (2024). Experimental Study on Performance and Emissions of BS VI Complaint EFI Motorbike with Oxyg</data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">2</data>
+  <data key="d4">carbon;carbon dioxide;co 2 emission;commercial implementation;dynamometer;ethanol;fuel economy;gasoline;nitrogen oxide;nox emission;oxygen;oxygen content;oxygenated fuel;oxygenated fuel blend;performance and emission;test cycle;wide open throttle;zero emission</data>
+</node>
+<node id="katijan|2019|an experimental study for emission of fo">
+  <data key="d0">Katijan A. (2019). An experimental study for emission of four stroke carbureted and fuel injection motorcycle</data>
+  <data key="d1">True</data>
+  <data key="d2">2019</data>
+  <data key="d3">15</data>
+  <data key="d4">carbureted engine;co sub 2 sub;fuel injection;hydrocarbon</data>
+</node>
+<node id="costagliola|2016|performances and emissions of a 4 stroke">
+  <data key="d0">Costagliola M.A. (2016). Performances and emissions of a 4-stroke motorcycle fuelled with ethanol/gasoline blends</data>
+  <data key="d1">True</data>
+  <data key="d2">2016</data>
+  <data key="d3">78</data>
+  <data key="d4">alternative fuel;bioethanol;bioethanol gasoline blend;carbon;carbon monoxide;chassis dynamometer test;combustion;commercial gasoline;dynamometer;electronic control unit;engine;engine cylinder;ethanol;experimental investigation;four stroke motorcycle;fuel;gasoline;ignition;incomplete combustion;motorcycle;motorcycle emission;particulate;unregulated emission;voc;volatile organic compound</data>
+</node>
+<node id="anuar|2016|flow analysis of piston head geometry fo">
+  <data key="d0">Anuar A.R.S. (2016). Flow analysis of piston head geometry for direct injection spark ignition engine</data>
+  <data key="d1">True</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4">cfd simulation;direct injection;piston head geometry;stratified combustion</data>
+</node>
+<node id="suthisripok|2017|bi fuel system   gasoline lpg in a used ">
+  <data key="d0">Suthisripok T. (2017). Bi-fuel System - Gasoline/LPG in A Used 4-Stroke Motorcycle - Fuel Injection Type</data>
+  <data key="d1">True</data>
+  <data key="d2">2017</data>
+  <data key="d3">2</data>
+  <data key="d4">air-fuel ratio;consumption rate;electronic fuel;energy density;environmental friendly;exhaust emission;fuel;fuel injection;fuel storage;fuel tank;gasoline;gasoline vehicle;motorcycle;pressure relief valve;safety relief valve</data>
+</node>
+<node id="tuan|2022|improving performance and reducing emiss">
+  <data key="d0">Tuan N.T. (2022). Improving performance and reducing emissions from a gasoline and liquefied petroleum gas b</data>
+  <data key="d1">True</data>
+  <data key="d2">2022</data>
+  <data key="d3">11</data>
+  <data key="d4">alternative fuel;bi fuel;biofuel;cycle transport;emission control;fuel economy;fuel injection;gas emission;gasoline;improving performance;liquefied petroleum gas;manufacture;motorcycle;performance;power;reducing emission;simulation platform;software testing;viet nam;wave engine;wave motorcycle</data>
+</node>
+<node id="albaladejo hernandez|2020|influence of catalyst  exhaust systems a">
+  <data key="d0">Albaladejo-Hernández D. (2020). Influence of catalyst, exhaust systems and ECU configurations on the motorcycle pollutant </data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">14</data>
+  <data key="d4">calibration;catalyst;drop;electronic control unit;exhaust emission;exhaust gase;exhaust pipe;exhaust system;manufacture;mineral wool;noise reducing;operating temperature;original system;perforated pipe;pressure drop;regulatory emission;wltc</data>
+</node>
+<node id="sakthivel|2017|development of cost effective smart engi">
+  <data key="d0">Sakthivel B. (2017). Development of Cost Effective Smart Engine Management System for Two Wheeler Application</data>
+  <data key="d1">True</data>
+  <data key="d2">2017</data>
+  <data key="d3">0</data>
+  <data key="d4">automotive industry;catalytic converter;chassis dynamometer;closed loop system;control system;cost;cost effectiveness;dynamometer;electronic carburetion;engine;engine management system;exhaust gase;experimental validation;fuel;fuel injection;fuel injection comparison;fuel management system;low cost smart fuel management system;performance;pollution;pollution control;regulatory authoritie;solenoid;vehicle;vehicle performance test;voltage control</data>
+</node>
+<node id="adian|2020|comparison of the effect of 10  ethanol ">
+  <data key="d0">Adian F. (2020). Comparison of the effect of 10% ethanol addition in 88 and 98 gasoline RON on motorcycle e</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">5</data>
+  <data key="d4"></data>
+</node>
+<node id="kiran|2024|experimental investigation on co2 emissi">
+  <data key="d0">Kiran Gowda M.R. (2024). Experimental Investigation on CO2 Emission Characteristics of Modified SI-Engine with Dire</data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">4</data>
+  <data key="d4">co sub 2 sub emission;combustion;direct fuel injection technique;spark ignition engine</data>
+</node>
+<node id="van|2022|performance and emissions of motorcycle ">
+  <data key="d0">Van Ga B. (2022). Performance and Emissions of Motorcycle Engine Fueled with LPG-Ethanol by Port Injection</data>
+  <data key="d1">True</data>
+  <data key="d2">2022</data>
+  <data key="d3">0</data>
+  <data key="d4">alternative fuel;computer software;control signal;engine;engine testing;ethanol;flexible adjustment;gasoline;instrument testing;liquefied petroleum gas;load controller;motorcycle;performance and emission;port fuel injection;port injection;renewable energie;renewable energy;testing instrument</data>
+</node>
+<node id="purwanto|2024|the fuel system modification to strength">
+  <data key="d0">Purwanto W. (2024). THE FUEL SYSTEM MODIFICATION TO STRENGTHEN ACHIEVEMENT AND THE PROSPECT OF UTILIZING GASOL</data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">5</data>
+  <data key="d4">carburetor;electronic fuel injection;exhaust emission;modification;performance</data>
+</node>
+<node id="ilyas|2020|improving fuel consumption using electro">
+  <data key="d0">Ilyas S. (2020). Improving fuel consumption using Electronic Fuel Injection Technology for low-powered Moto</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">3</data>
+  <data key="d4">baseline vehicle;carburetor;cold start problem;correction factor;developing countrie;efficiency;electronic fuel injection;engine;engine operating condition;fuel;fuel consumption;fuel delivery system;fuel economy;fuel injection;fuel injector;hazardous emission;spark ignition engine;starting</data>
+</node>
+<node id="sutiman|2020|simple design of electronics engine mana">
+  <data key="d0">Sutiman (2020). Simple design of electronics engine management for motorcycle</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">1</data>
+  <data key="d4">apprentice;automobile electronic equipment;capacitor discharge;conventional motor;electronic fuel injection;electronic system;engine;engine management;fuel;fuel injection;iats;injection system;low pass filter;lpf;map;microcontroller;microcontroller system;retrofitting;signal processing;tps</data>
+</node>
+<node id="savioli|2024|engine mass flow estimation through neur">
+  <data key="d0">Savioli T. (2024). Engine Mass Flow Estimation through Neural Network Modeling in Semi-Transient Conditions: </data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">5</data>
+  <data key="d4">calibration;engine;gradient boosted decision;neural network;random forest;vehicle</data>
+</node>
+<node id="li|2024|applications of electric heating technol">
+  <data key="d0">Li K. (2024). Applications of Electric Heating Technology in Vehicle Exhaust Pollution Control</data>
+  <data key="d1">True</data>
+  <data key="d2">2024</data>
+  <data key="d3">8</data>
+  <data key="d4">after treatment;aftertreatment;atmospheric pollution;cold start;electric heating;electric power system;electric vehicle;engine;exhaust emission;fuel consumption;gase;heating technology;heating up;light off;motor vehicle;pollution control;power supply;purification;vehicle exhaust</data>
+</node>
+<node id="triwiyatno|2020|design of air fuel ratio control using g">
+  <data key="d0">Triwiyatno A. (2020). Design of Air-Fuel Ratio Control Using Gain- Scheduled Fuzzy-PID for Small Scooter Engine</data>
+  <data key="d1">True</data>
+  <data key="d2">2020</data>
+  <data key="d3">2</data>
+  <data key="d4">air fuel ratio control;air-fuel ratio;continuous operation;controller;electrical control unit;engine;engine speed;fuel injection;fuzzy control;fuzzy logic;fuzzy pid;fuzzy pid algorithm;gain scheduling;gasoline;injection timing;motorcycle;no load condition;nonlinear characteristic;small scooter engine;three term control system;throttle opening;vehicle</data>
+</node>
+<node id="mokhtar|2025|performance  emissions  and combustion a">
+  <data key="d0">Mokhtar (2025). Performance, Emissions, and Combustion Analysis of Gasoline-Ethanol-Methanol Blends in a S</data>
+  <data key="d1">True</data>
+  <data key="d2">2025</data>
+  <data key="d3">21</data>
+  <data key="d4">combustion analysis;condition;cumulative heat;cycle to cycle variation;cycle to cycle variation cumulative heat release;direct injection;emission and combustion;ethanol;exhaust emission;fuel blend;heat release;ignition system;methanol;performance</data>
+</node>
+<node id="gao|2019|review of thermal management of catalyti">
+  <data key="d0">Gao J. (2019). Review of Thermal Management of Catalytic Converters to Decrease Engine Emissions During C</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2016|new research assessing the effect of eng">
+  <data key="d0">Iodice P. (2016). New Research Assessing the Effect of Engine Operating Conditions on Regulated Emissions of</data>
+  <data key="d1">False</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="knapp|1998|the effect of ethanol fuel on the emissi">
+  <data key="d0">Knapp K.T. (1998). The Effect of Ethanol Fuel on the Emissions of Vehicles Over a Wide Range of Temperatures</data>
+  <data key="d1">False</data>
+  <data key="d2">1998</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="nguyen|2019|performance and emission characteristics">
+  <data key="d0">Nguyen D.K. (2019). Performance and Emission Characteristics of a Port Fuel Injected</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="niven|2005|ethanol in gasoline  environmental impac">
+  <data key="d0">Niven R.K. (2005). Ethanol in Gasoline: Environmental Impacts and Sustainability Review Article</data>
+  <data key="d1">False</data>
+  <data key="d2">2005</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="raine|1995|modeling of nitric oxide formation in sp">
+  <data key="d0">Raine R.R. (1995). Modeling of Nitric Oxide Formation in Spark Ignition Engines with a Multizone Burned Gas</data>
+  <data key="d1">False</data>
+  <data key="d2">1995</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="agarwal|2022|greener and scalable e fuels for decarbo">
+  <data key="d0">Agarwal A.K. (2022). Greener and scalable E-fuels for decarbonization of transport</data>
+  <data key="d1">False</data>
+  <data key="d2">2022</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="heywood|1988|internal combustion engine fundamentals">
+  <data key="d0">Heywood J.B. (1988). Internal Combustion Engine Fundamentals</data>
+  <data key="d1">False</data>
+  <data key="d2">1988</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="archer|2001|advanced electronic fuel injection syste">
+  <data key="d0">Archer M. (2001). Advanced Electronic Fuel Injection Systems – An Emissions Solution for both 2-and 4-stroke</data>
+  <data key="d1">False</data>
+  <data key="d2">2001</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="tsai|2018|fuel economy and volatile organic compou">
+  <data key="d0">Tsai J.-H. (2018). Fuel Economy and Volatile Organic Compound Exhaust Emission for Motorcycles with Various R</data>
+  <data key="d1">False</data>
+  <data key="d2">2018</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="ashok|2016|a review on control system architecture ">
+  <data key="d0">Ashok B. (2016). A Review on Control System Architecture of a SI Engine Management System</data>
+  <data key="d1">False</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="li|2015|exhaust and evaporative emissions from m">
+  <data key="d0">Li L. (2015). Exhaust and evaporative emissions from motorcycles fueled with ethanol gasoline blends. Sc</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="yang|2012|effects of ethanol blended gasoline on e">
+  <data key="d0">Yang H.H. (2012). Effects of ethanol-blended gasoline on emissions of regulated air pollutants and carbonyls</data>
+  <data key="d1">False</data>
+  <data key="d2">2012</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="yao|2009|effects of ethanol blended gasoline on a">
+  <data key="d0">Yao Y.C. (2009). Effects of ethanol-blended gasoline on air pollutant emissions from motorcycle</data>
+  <data key="d1">False</data>
+  <data key="d2">2009</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="agarwal|2014|combustion">
+  <data key="d0">Agarwal A.K. (2014). Combustion</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="chen|2020|parametric study on effects of excess ai">
+  <data key="d0">Chen Z. (2020). Parametric study on effects of excess air/fuel ratio</data>
+  <data key="d1">False</data>
+  <data key="d2">2020</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="costagliola|2016|bioethanol gasoline blends for fuelling ">
+  <data key="d0">Costagliola M.A. (2016). Bioethanol/gasoline blends for fuelling conventional and hybrid scooter. Regulated and unr</data>
+  <data key="d1">False</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="verhelst|2019|methanol as a fuel for internal combusti">
+  <data key="d0">Verhelst S. (2019). Methanol as a fuel for internal combustion engines</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="duc|2018|performance enhancement and emission red">
+  <data key="d0">Duc K.N. (2018). Performance Enhancement and Emission Reduction of Used Motorcycles Using Flexible Fuel Tec</data>
+  <data key="d1">False</data>
+  <data key="d2">2018</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2013|influence of ethanol gasoline blended fu">
+  <data key="d0">Iodice P. (2013). Influence of Ethanol-Gasoline Blended Fuels on Cold Start Emissions of a Four-Stroke Motor</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2013|road transport emission inventory in a r">
+  <data key="d0">Iodice P. (2013). Road Transport Emission Inventory in a Regional Area by Using Experimental Two-Wheelers Em</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2015|exhaust emissions of new high performanc">
+  <data key="d0">Iodice P. (2015). Exhaust Emissions of New High-Performance Motorcycles in Hot and Cold Conditions</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2018|ethanol in gasoline fuel blends  effect ">
+  <data key="d0">Iodice P. (2018). Ethanol in Gasoline Fuel Blends: Effect on Fuel Consumption and Engine Out Emissions of SI</data>
+  <data key="d1">False</data>
+  <data key="d2">2018</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="ozsezen|2011|performance and combustion characteristi">
+  <data key="d0">Ozsezen A.N. (2011). Performance and Combustion Characteristics of Alcohol-Gasoline Blends at Wide-Open Throttl</data>
+  <data key="d1">False</data>
+  <data key="d2">2011</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="toulson|2010|a review of pre chamber initiated jet ig">
+  <data key="d0">Toulson E. (2010). A Review of Pre-Chamber Initiated Jet Ignition Combustion Systems</data>
+  <data key="d1">False</data>
+  <data key="d2">2010</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="wu|2004|the influence of air fuel ratio on engin">
+  <data key="d0">Wu C.W. (2004). The influence of air-fuel ratio on engine performance and pollutant emission of an SI engi</data>
+  <data key="d1">False</data>
+  <data key="d2">2004</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="paul|2010|flow field development in a direct injec">
+  <data key="d0">Paul B. (2010). Flow field development in a direct injection diesel engine with different manifolds</data>
+  <data key="d1">False</data>
+  <data key="d2">2010</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="pourkhesalian|2010|alternative fuel and gasoline in an si e">
+  <data key="d0">Pourkhesalian A.M. (2010). Alternative fuel and gasoline in an SI engine: A comparative study of performance and emis</data>
+  <data key="d1">False</data>
+  <data key="d2">2010</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="abu zaid|2004|effect of methanol addition on the perfo">
+  <data key="d0">Abu-Zaid M. (2004). Effect of methanol addition on the performance of spark ignition engines</data>
+  <data key="d1">False</data>
+  <data key="d2">2004</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="celik|2011|the use of pure methanol as fuel at high">
+  <data key="d0">Celik O. (2011). The use of pure methanol as fuel at high compression ratio in a single cylinder gasoline e</data>
+  <data key="d1">False</data>
+  <data key="d2">2011</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="ferrara|2012|an innovative solution for two stroke en">
+  <data key="d0">Ferrara G. (2012). An Innovative Solution for Two-Stroke Engines to Reduce the Short-Circuit Effects</data>
+  <data key="d1">False</data>
+  <data key="d2">2012</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="balduzzi|2015|development of a low pressure direct inj">
+  <data key="d0">Balduzzi F. (2015). Development of a Low Pressure Direct Injection System for a Small 2S Engine. Part I-CFD An</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="romani|2015|development of a low pressure direct inj">
+  <data key="d0">Romani L. (2015). Development of a Low Pressure Direct Injection System for a Small 2S Engine. Part II-Exper</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="balduzzi|2015|cfd analysis of the effect of the inject">
+  <data key="d0">Balduzzi F. (2015). CFD Analysis of the Effect of the Injection Pressure on a Small 2S LPDI Engine</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="romani|2017|fine tuning of a two stoke engine in ful">
+  <data key="d0">Romani L. (2017). Fine-Tuning of a Two Stoke Engine in Full Power Configuration Provided with a Low Pressure</data>
+  <data key="d1">False</data>
+  <data key="d2">2017</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="ciampolini|2020|cfd analysis of the fuel air mixture for">
+  <data key="d0">Ciampolini M. (2020). CFD Analysis of the Fuel-Air Mixture Formation Process in Passive Prechambers for Use in a</data>
+  <data key="d1">False</data>
+  <data key="d2">2020</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="costagliola|2014|exhaust emissions of volatile organic co">
+  <data key="d0">Costagliola M.A. (2014). Exhaust emissions of volatile organic compounds of powered two-wheelers: Effect of cold st</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="hu|2018|travel mode choices in small cities of c">
+  <data key="d0">Hu H. (2018). Travel mode choices in small cities of China: A case study of Changting</data>
+  <data key="d1">False</data>
+  <data key="d2">2018</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="prati|2011|influence of driving cycles on euro 3 sc">
+  <data key="d0">Prati M.V. (2011). Influence of driving cycles on Euro 3 scooter emissions and fuel consumption</data>
+  <data key="d1">False</data>
+  <data key="d2">2011</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="chitragar|2016|an experimental study on combustion and ">
+  <data key="d0">Chitragar P.R. (2016). An experimental study on combustion and emission analysis of four cylinders 4-stroke gasol</data>
+  <data key="d1">False</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="hsieh|2002|engine performance and pollutant emissio">
+  <data key="d0">Hsieh W.D. (2002). Engine performance and pollutant emission of an SI engine using ethanol-gasoline blended f</data>
+  <data key="d1">False</data>
+  <data key="d2">2002</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="jahirul|2010|comparative engine performance and emiss">
+  <data key="d0">Jahirul M.I. (2010). Comparative engine performance and emission analysis of CNG and gasoline in a retrofitted</data>
+  <data key="d1">False</data>
+  <data key="d2">2010</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="wahyu|2019|effect of cassava biogasoline on fuel co">
+  <data key="d0">Wahyu M. (2019). Effect of Cassava Biogasoline on Fuel Consumption and CO Exhaust Emissions</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="waluyo|2021|fuel performance for stable homogeneous ">
+  <data key="d0">Waluyo B. (2021). Fuel performance for stable homogeneous gasoline-methanol-ethanol blends</data>
+  <data key="d1">False</data>
+  <data key="d2">2021</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="nugroho|2018|the effect of ethanol on fuel tank corro">
+  <data key="d0">Nugroho R. (2018). The Effect of Ethanol on Fuel Tank Corrosion Rate</data>
+  <data key="d1">False</data>
+  <data key="d2">2018</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="anon|2019|nguyen x  p">
+  <data key="d0">(2019). Nguyen X. P.</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sinaga|2021|study on combustion">
+  <data key="d0">Sinaga N. (2021). Study on combustion</data>
+  <data key="d1">False</data>
+  <data key="d2">2021</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sakai|2022|relative particle emission tendencies of">
+  <data key="d0">Sakai S. (2022). Relative particle emission tendencies of 2-methyl-3-buten-2-ol–gasoline</data>
+  <data key="d1">False</data>
+  <data key="d2">2022</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="yakin|2021|effect of different types of fuels teste">
+  <data key="d0">Yakin A. (2021). Effect of different types of fuels tested in a gasoline engine on engine performance and e</data>
+  <data key="d1">False</data>
+  <data key="d2">2021</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="zhou|2022|impacts of applying ethanol blended gaso">
+  <data key="d0">Zhou Z. (2022). Impacts of applying ethanol blended gasoline and evaporation emission control to motor veh</data>
+  <data key="d1">False</data>
+  <data key="d2">2022</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="elfasakhany|2015|investigations on the effects of ethanol">
+  <data key="d0">Elfasakhany A. (2015). Investigations on the effects of ethanol–methanol–gasoline blends in a spark-ignition engi</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="alvarez|2009|assessing the real world performance of ">
+  <data key="d0">Alvarez R. (2009). Assessing the real-world performance of modern pollutant abatement systems on motorcycles</data>
+  <data key="d1">False</data>
+  <data key="d2">2009</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="mattrel|2004|voc composition and ozone forming potent">
+  <data key="d0">Mattrel P. (2004). VOC composition and ozone-forming potential of the exhaust gas of in-use motorcycles</data>
+  <data key="d1">False</data>
+  <data key="d2">2004</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="vasic|2006|comparison of real world emissions from ">
+  <data key="d0">Vasic A. (2006). Comparison of real-world emissions from two-wheelers and passenger cars</data>
+  <data key="d1">False</data>
+  <data key="d2">2006</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="zhao|2011|effects of different mixing ratios on em">
+  <data key="d0">Zhao H. (2011). Effects of different mixing ratios on emissions from passenger cars fueled with methanol/g</data>
+  <data key="d1">False</data>
+  <data key="d2">2011</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sarathy|2014|alcohol combustion chemistry">
+  <data key="d0">Sarathy S.M. (2014). Alcohol Combustion Chemistry</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="di|2022|alcohol fuels in spark ignition engines">
+  <data key="d0">Di Luca G. (2022). Alcohol Fuels in Spark Ignition Engines</data>
+  <data key="d1">False</data>
+  <data key="d2">2022</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="vancoillie|2013|the potential of methanol as a fuel for ">
+  <data key="d0">Vancoillie J. (2013). The Potential of Methanol as a Fuel for Flex-Fuel and Dedicated Spark-Ignition Engines</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="goktas|2021|an evaluation of the use of alcohol fuel">
+  <data key="d0">Goktas M. (2021). An Evaluation of the Use of Alcohol Fuels in SI Engines in Terms of Performance</data>
+  <data key="d1">False</data>
+  <data key="d2">2021</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="gong|2008|combustion of a spark ignition methanol ">
+  <data key="d0">Gong C. (2008). Combustion of a Spark-Ignition Methanol Engine during Cold Start under Cycle-by-Cycle Cont</data>
+  <data key="d1">False</data>
+  <data key="d2">2008</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="olah|2005|beyond oil and gas  the methanol economy">
+  <data key="d0">Olah G.A. (2005). Beyond Oil and Gas: The Methanol Economy</data>
+  <data key="d1">False</data>
+  <data key="d2">2005</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="reed|1973|methanol  a versatile fuel for immediate">
+  <data key="d0">Reed T.B. (1973). Methanol: A Versatile Fuel for Immediate Use: Methanol Can Be Made from Gas</data>
+  <data key="d1">False</data>
+  <data key="d2">1973</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="vancoillie|2012|comparison of the renewable transportati">
+  <data key="d0">Vancoillie J. (2012). Comparison of the Renewable Transportation Fuels</data>
+  <data key="d1">False</data>
+  <data key="d2">2012</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="yanju|2008|effects of methanol gasoline blends on a">
+  <data key="d0">Yanju W. (2008). Effects of Methanol/Gasoline Blends on a Spark Ignition Engine Performance and Emissions</data>
+  <data key="d1">False</data>
+  <data key="d2">2008</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="gong|2011|regulated emissions from a direct inject">
+  <data key="d0">Gong C.M. (2011). Regulated Emissions from a Direct-Injection Spark-Ignition Methanol Engine</data>
+  <data key="d1">False</data>
+  <data key="d2">2011</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="balki|2014|the effect of different alcohol fuels on">
+  <data key="d0">Balki M.K. (2014). The Effect of Different Alcohol Fuels on the Performance</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="geng|2015|experimental investigation on the combus">
+  <data key="d0">Geng P. (2015). Experimental Investigation on the Combustion and Particulate Matter (PM) Emissions from a</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="zhao|2024|comparative study on combustion and emis">
+  <data key="d0">Zhao Z. (2024). Comparative study on combustion and emission of ternary-fuel combined supply SI engine wit</data>
+  <data key="d1">False</data>
+  <data key="d2">2024</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="anon|2023|gad m  s">
+  <data key="d0">(2023). Gad M. S.</data>
+  <data key="d1">False</data>
+  <data key="d2">2023</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="li|2010|effect of injection and ignition timings">
+  <data key="d0">Li J. (2010). Effect of injection and ignition timings on performance and emissions from a spark-ignitio</data>
+  <data key="d1">False</data>
+  <data key="d2">2010</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sayin|2007|performance and exhaust emissions of a g">
+  <data key="d0">Sayin C. (2007). Performance and exhaust emissions of a gasoline engine using artificial neural network</data>
+  <data key="d1">False</data>
+  <data key="d2">2007</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="zareei|2013|study and the effects of ignition timing">
+  <data key="d0">Zareei J. (2013). Study and the effects of ignition timing on gasoline engine performance and emissions</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="liu|2007|study of spark ignition engine fueled wi">
+  <data key="d0">Liu S. (2007). Study of Spark Ignition Engine Fueled with Methanol/Gasoline Fuel Blends</data>
+  <data key="d1">False</data>
+  <data key="d2">2007</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="amin|2016|teknologi motor bensin">
+  <data key="d0">Amin S.T.B. (2016). Teknologi Motor Bensin</data>
+  <data key="d1">False</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="chen|2019|effects of spark timing and methanol add">
+  <data key="d0">Chen Z. (2019). Effects of Spark Timing and Methanol Addition on Combustion Characteristics and Emissions</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="agarwal|2015|unregulated emissions from a gasohol  e5">
+  <data key="d0">Agarwal A.K. (2015). Unregulated Emissions from a Gasohol (E5</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sharma|2019|effect of fuel injection pressure and en">
+  <data key="d0">Sharma N. (2019). Effect of Fuel Injection Pressure and Engine Speed on Performance</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="chan|1995|comparison of tail pipe emissions from m">
+  <data key="d0">Chan C.C. (1995). Comparison of tail-pipe emissions from motorcycles and passenger cars</data>
+  <data key="d1">False</data>
+  <data key="d2">1995</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="nekooei|2017|hybrid fuzzy logic controller in matlab ">
+  <data key="d0">Nekooei M. (2017). Hybrid Fuzzy Logic Controller in Matlab/Simulink for Controlling AFR of SI Engine</data>
+  <data key="d1">False</data>
+  <data key="d2">2017</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="fu|2020|the experimental study on transient emis">
+  <data key="d0">Fu J. (2020). The experimental study on transient emissions and engine behaviors of a sporting motorcycl</data>
+  <data key="d1">False</data>
+  <data key="d2">2020</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="hassani|2016|an assessment of gasoline motorcycle emi">
+  <data key="d0">Hassani A. (2016). An assessment of gasoline motorcycle emissions performance and understanding their contrib</data>
+  <data key="d1">False</data>
+  <data key="d2">2016</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="kean|2003|effects of vehicle speed and engine load">
+  <data key="d0">Kean A.J. (2003). Effects of vehicle speed and engine load on motor vehicle emissions</data>
+  <data key="d1">False</data>
+  <data key="d2">2003</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="lin|2008|relationships between characteristics of">
+  <data key="d0">Lin C.W. (2008). Relationships between characteristics of motorcycles and hydrocarbon emissions in Taiwan:</data>
+  <data key="d1">False</data>
+  <data key="d2">2008</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2015|analytical experimental analysis of last">
+  <data key="d0">Iodice P. (2015). Analytical-experimental analysis of last generation medium-size motorcycles emission behav</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="hamada|2014|an experimental study for performance an">
+  <data key="d0">Hamada K.I. (2014). An experimental study for performance and emissions of a small four-stroke SI engine for m</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="iodice|2015|appraisal of pollutant emissions and air">
+  <data key="d0">Iodice P. (2015). Appraisal of pollutant emissions and air quality state in a critical Italian region: Metho</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sulistyo|2023|performance and emission characteristics">
+  <data key="d0">Sulistyo B. (2023). Performance and Emission Characteristics Using Dual Injection System of Gasoline and Ethan</data>
+  <data key="d1">False</data>
+  <data key="d2">2023</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="wibowo|2020|the optimization of the relationship bet">
+  <data key="d0">Wibowo C. (2020). The optimization of the relationship between octane number of gasoline-ethanol blend fuels</data>
+  <data key="d1">False</data>
+  <data key="d2">2020</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="syarifudin|2021|effect methanol">
+  <data key="d0">Syarifudin (2021). Effect methanol</data>
+  <data key="d1">False</data>
+  <data key="d2">2021</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="caprioli|2021|design of a novel 2 stroke si engine for">
+  <data key="d0">Caprioli S. (2021). Design of a Novel 2-Stroke SI Engine for Hybrid Light Aircraft</data>
+  <data key="d1">False</data>
+  <data key="d2">2021</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="triwiyatno|2015|smart controller design of air to fuel r">
+  <data key="d0">Triwiyatno A. (2015). Smart controller design of air to fuel ratio ( afr) and brake control system on gasoline e</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="gong|2019|influence of ignition timing on combusti">
+  <data key="d0">Gong C. (2019). Influence of ignition timing on combustion and emissions of a spark-ignition methanol engi</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="honek|2015|a low complexity explicit mpc controller">
+  <data key="d0">Honek M. (2015). A low-complexity explicit mpc controller for afr control</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="karthikeyan|2013|design and fabrication of an electronic ">
+  <data key="d0">Karthikeyan G. (2013). Design and fabrication of an electronic fuel injection kit for a conventional small capaci</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="jansri|2012|enhanced model and fuzzy strategy of air">
+  <data key="d0">Jansri A. (2012). Enhanced model and fuzzy strategy of air to fuel ratio control for spark ignition engines</data>
+  <data key="d1">False</data>
+  <data key="d2">2012</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="nekooei|2017|application of hybrid fuzzy logic contro">
+  <data key="d0">Nekooei M.J. (2017). Application of Hybrid Fuzzy Logic Controller for Controlling AFR Engine Application of Hyb</data>
+  <data key="d1">False</data>
+  <data key="d2">2017</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="haider|2014|an initial study of pid and fuzzy pid co">
+  <data key="d0">Haider I. (2014). An initial study of pid and fuzzy pid controller design for non-linear si engine speed and</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="franceschi|2007|an adaptive delay compensated pid air fu">
+  <data key="d0">Franceschi E.M. (2007). An adaptive delay-compensated pid air fuel ratio controller</data>
+  <data key="d1">False</data>
+  <data key="d2">2007</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="al himyari|2014|review of air fuel ratio prediction and ">
+  <data key="d0">Al-Himyari B.A. (2014). Review of Air-Fuel Ratio Prediction and Control Methods</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="finding|2004|implementing the practical">
+  <data key="d0">Finding the Radical (2004). Implementing the Practical</data>
+  <data key="d1">False</data>
+  <data key="d2">2004</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="liu|2010|a fuzzy neural network and application t">
+  <data key="d0">Liu Z.Q. (2010). A fuzzy neural network and application to air-fuel ratio control under gasoline engine tra</data>
+  <data key="d1">False</data>
+  <data key="d2">2010</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="wu|2019|observer based internal model air fuel r">
+  <data key="d0">Wu H.-M. (2019). Observer-based internal model air-fuel ratio control of lean-burn si engines</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="godil|2011|fuzzy logic  a  simple  solution for com">
+  <data key="d0">Godil S. (2011). Fuzzy logic: A 'simple' solution for complexities in neurosciences</data>
+  <data key="d1">False</data>
+  <data key="d2">2011</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="buku|2015|pt  astra honda motor">
+  <data key="d0">Buku pedoman reparasi scoopy esp (2015). PT. Astra Honda Motor</data>
+  <data key="d1">False</data>
+  <data key="d2">2015</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="meng|2019|adaptive air fuel ratio regulation for p">
+  <data key="d0">Meng L. (2019). Adaptive air-fuel ratio regulation for port-injected spark-ignited engines based on a gene</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="heywood|1988|internal combustion engine fundementals">
+  <data key="d0">Heywood J.B. (1988). Internal Combustion Engine Fundementals</data>
+  <data key="d1">False</data>
+  <data key="d2">1988</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="yao|2013|emissions of gaseous pollutant from moto">
+  <data key="d0">Yao Y.C. (2013). Emissions of gaseous pollutant from motorcycle powered by ethanol-gasoline blend</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="shankar|2008|advanced port injection solution for mot">
+  <data key="d0">Shankar R. (2008). Advanced port injection solution for motorcycle application</data>
+  <data key="d1">False</data>
+  <data key="d2">2008</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="sogawa|2001|development of the high pressure direct ">
+  <data key="d0">Sogawa M. (2001). Development of the High Pressure Direct Injection (HPDI) System for Two-Stroke Outboard Mo</data>
+  <data key="d1">False</data>
+  <data key="d2">2001</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="winkler|2008|application of low pressure direct injec">
+  <data key="d0">Winkler F. (2008). Application of Low Pressure Direct Injection and Semi-Direct Injection to a Small Capacity</data>
+  <data key="d1">False</data>
+  <data key="d2">2008</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="masum|2014|performance and emission analysis of a m">
+  <data key="d0">Masum B.M. (2014). Performance and Emission Analysis of a Multi Cylinder Gasoline Engine Operating at Differe</data>
+  <data key="d1">False</data>
+  <data key="d2">2014</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="gravalos|2013|emissions characteristics of spark ignit">
+  <data key="d0">Gravalos I. (2013). Emissions Characteristics of Spark Ignition Engine Operating on Lower Higher Molecular Mas</data>
+  <data key="d1">False</data>
+  <data key="d2">2013</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="pulkrabek|2004|engineering fundamentals of the internal">
+  <data key="d0">Pulkrabek Willard W. (2004). Engineering fundamentals of the internal combustion engine.</data>
+  <data key="d1">False</data>
+  <data key="d2">2004</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="bayraktar|2005|investigating the effects of lpg on spar">
+  <data key="d0">Bayraktar H. (2005). Investigating the effects of LPG on spark ignition engine combustion and performance</data>
+  <data key="d1">False</data>
+  <data key="d2">2005</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="mourad|2019|investigation into si engine performance">
+  <data key="d0">Mourad M. (2019). Investigation into SI engine performance characteristics and emissions fuelled with ethano</data>
+  <data key="d1">False</data>
+  <data key="d2">2019</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<node id="shetty|2022|in cylinder pressure based combustion an">
+  <data key="d0">Shetty S. (2022). In-cylinder pressure based combustion analysis of cycle-by-cycle variations in a dual spar</data>
+  <data key="d1">False</data>
+  <data key="d2">2022</data>
+  <data key="d3">0</data>
+  <data key="d4"></data>
+</node>
+<edge source="tien|2022|study on improving emission conversion e" target="duc|2018|study on performance enhancement and emi"/>
+<edge source="tien|2022|study on improving emission conversion e" target="gao|2019|review of thermal management of catalyti"/>
+<edge source="tien|2022|study on improving emission conversion e" target="iodice|2016|new research assessing the effect of eng"/>
+<edge source="tien|2022|study on improving emission conversion e" target="knapp|1998|the effect of ethanol fuel on the emissi"/>
+<edge source="tien|2022|study on improving emission conversion e" target="nguyen|2019|performance and emission characteristics"/>
+<edge source="tien|2022|study on improving emission conversion e" target="niven|2005|ethanol in gasoline  environmental impac"/>
+<edge source="tien|2022|study on improving emission conversion e" target="raine|1995|modeling of nitric oxide formation in sp"/>
+<edge source="kre|2024|fuel saving effect and performance of ve" target="agarwal|2022|greener and scalable e fuels for decarbo"/>
+<edge source="schurl|2025|overcoming challenges in motorcycle exha" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="mien|2019|a new method to control fuel saving eco " target="archer|2001|advanced electronic fuel injection syste"/>
+<edge source="mien|2019|a new method to control fuel saving eco " target="tsai|2018|fuel economy and volatile organic compou"/>
+<edge source="fujiwara|2025|model based calibration of ecu for small" target="ashok|2016|a review on control system architecture "/>
+<edge source="yao|2017|investigating criteria and organic air p" target="li|2015|exhaust and evaporative emissions from m"/>
+<edge source="yao|2017|investigating criteria and organic air p" target="niven|2005|ethanol in gasoline  environmental impac"/>
+<edge source="yao|2017|investigating criteria and organic air p" target="yang|2012|effects of ethanol blended gasoline on e"/>
+<edge source="yao|2017|investigating criteria and organic air p" target="yao|2009|effects of ethanol blended gasoline on a"/>
+<edge source="agarwal|2020|development of port fuel injected methan" target="agarwal|2014|combustion"/>
+<edge source="agarwal|2020|development of port fuel injected methan" target="chen|2020|parametric study on effects of excess ai"/>
+<edge source="agarwal|2020|development of port fuel injected methan" target="costagliola|2016|bioethanol gasoline blends for fuelling "/>
+<edge source="agarwal|2020|development of port fuel injected methan" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="agarwal|2020|development of port fuel injected methan" target="verhelst|2019|methanol as a fuel for internal combusti"/>
+<edge source="agarwal|2020|development of port fuel injected methan" target="yang|2012|effects of ethanol blended gasoline on e"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="duc|2018|performance enhancement and emission red"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="duc|2018|study on performance enhancement and emi"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="iodice|2013|influence of ethanol gasoline blended fu"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="iodice|2013|road transport emission inventory in a r"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="iodice|2015|exhaust emissions of new high performanc"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="iodice|2018|ethanol in gasoline fuel blends  effect "/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="knapp|1998|the effect of ethanol fuel on the emissi"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="niven|2005|ethanol in gasoline  environmental impac"/>
+<edge source="dinh|2020|study on performance enhancement and emi" target="ozsezen|2011|performance and combustion characteristi"/>
+<edge source="zhuang|2018|lean burn performance of a spark ignitio" target="toulson|2010|a review of pre chamber initiated jet ig"/>
+<edge source="zhuang|2018|lean burn performance of a spark ignitio" target="wu|2004|the influence of air fuel ratio on engin"/>
+<edge source="zhuang|2018|lean burn performance of a spark ignitio" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="komaro|2020|analysis of engine fuel injection system" target="paul|2010|flow field development in a direct injec"/>
+<edge source="pellizzaro|2022|impacts of methanol blended fuels on emi" target="pourkhesalian|2010|alternative fuel and gasoline in an si e"/>
+<edge source="pellizzaro|2022|impacts of methanol blended fuels on emi" target="abu zaid|2004|effect of methanol addition on the perfo"/>
+<edge source="pellizzaro|2022|impacts of methanol blended fuels on emi" target="celik|2011|the use of pure methanol as fuel at high"/>
+<edge source="bosi|2020|experimental analysis on the effects of " target="ferrara|2012|an innovative solution for two stroke en"/>
+<edge source="bosi|2020|experimental analysis on the effects of " target="balduzzi|2015|development of a low pressure direct inj"/>
+<edge source="bosi|2020|experimental analysis on the effects of " target="romani|2015|development of a low pressure direct inj"/>
+<edge source="bosi|2020|experimental analysis on the effects of " target="balduzzi|2015|cfd analysis of the effect of the inject"/>
+<edge source="bosi|2020|experimental analysis on the effects of " target="romani|2017|fine tuning of a two stoke engine in ful"/>
+<edge source="bosi|2020|experimental analysis on the effects of " target="ciampolini|2020|cfd analysis of the fuel air mixture for"/>
+<edge source="chen|2020|newer generation of scooters  polychlori" target="costagliola|2014|exhaust emissions of volatile organic co"/>
+<edge source="chen|2020|newer generation of scooters  polychlori" target="costagliola|2016|bioethanol gasoline blends for fuelling "/>
+<edge source="chen|2020|newer generation of scooters  polychlori" target="hu|2018|travel mode choices in small cities of c"/>
+<edge source="chen|2020|newer generation of scooters  polychlori" target="prati|2011|influence of driving cycles on euro 3 sc"/>
+<edge source="chen|2020|newer generation of scooters  polychlori" target="tsai|2018|fuel economy and volatile organic compou"/>
+<edge source="duc|2018|study on performance enhancement and emi" target="chitragar|2016|an experimental study on combustion and "/>
+<edge source="duc|2018|study on performance enhancement and emi" target="hsieh|2002|engine performance and pollutant emissio"/>
+<edge source="duc|2018|study on performance enhancement and emi" target="jahirul|2010|comparative engine performance and emiss"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="wahyu|2019|effect of cassava biogasoline on fuel co"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="waluyo|2021|fuel performance for stable homogeneous "/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="nugroho|2018|the effect of ethanol on fuel tank corro"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="anon|2019|nguyen x  p"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="sinaga|2021|study on combustion"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="sakai|2022|relative particle emission tendencies of"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="yakin|2021|effect of different types of fuels teste"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="zhou|2022|impacts of applying ethanol blended gaso"/>
+<edge source="purwanto|2023|study on the addition of a swirling vane" target="elfasakhany|2015|investigations on the effects of ethanol"/>
+<edge source="outapa|2017|dynamic air toxic emission factor of mot" target="alvarez|2009|assessing the real world performance of "/>
+<edge source="outapa|2017|dynamic air toxic emission factor of mot" target="mattrel|2004|voc composition and ozone forming potent"/>
+<edge source="outapa|2017|dynamic air toxic emission factor of mot" target="prati|2011|influence of driving cycles on euro 3 sc"/>
+<edge source="outapa|2017|dynamic air toxic emission factor of mot" target="vasic|2006|comparison of real world emissions from "/>
+<edge source="outapa|2017|dynamic air toxic emission factor of mot" target="zhao|2011|effects of different mixing ratios on em"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="sarathy|2014|alcohol combustion chemistry"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="di|2022|alcohol fuels in spark ignition engines"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="vancoillie|2013|the potential of methanol as a fuel for "/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="verhelst|2019|methanol as a fuel for internal combusti"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="agarwal|2022|greener and scalable e fuels for decarbo"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="goktas|2021|an evaluation of the use of alcohol fuel"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="gong|2008|combustion of a spark ignition methanol "/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="olah|2005|beyond oil and gas  the methanol economy"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="reed|1973|methanol  a versatile fuel for immediate"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="vancoillie|2012|comparison of the renewable transportati"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="yanju|2008|effects of methanol gasoline blends on a"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="gong|2011|regulated emissions from a direct inject"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="balki|2014|the effect of different alcohol fuels on"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="celik|2011|the use of pure methanol as fuel at high"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="agarwal|2020|development of port fuel injected methan"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="geng|2015|experimental investigation on the combus"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="zhao|2011|effects of different mixing ratios on em"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="liu|2007|study of spark ignition engine fueled wi"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="iodice|2016|new research assessing the effect of eng"/>
+<edge source="agarwal|2023|methanol  m85  port fuel injected spark " target="fu|2020|the experimental study on transient emis"/>
+<edge source="nghia|2025|comparative analysis of gasoline and bio" target="zhao|2024|comparative study on combustion and emis"/>
+<edge source="nghia|2025|comparative analysis of gasoline and bio" target="goktas|2021|an evaluation of the use of alcohol fuel"/>
+<edge source="nghia|2025|comparative analysis of gasoline and bio" target="di|2022|alcohol fuels in spark ignition engines"/>
+<edge source="mateo|2025|nipa based bioethanol as a renewable pur" target="sinaga|2021|study on combustion"/>
+<edge source="mateo|2025|nipa based bioethanol as a renewable pur" target="anon|2023|gad m  s"/>
+<edge source="mateo|2025|nipa based bioethanol as a renewable pur" target="yakin|2021|effect of different types of fuels teste"/>
+<edge source="syahrullah|2016|optimization and prediction of motorcycl" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="syahrullah|2016|optimization and prediction of motorcycl" target="li|2010|effect of injection and ignition timings"/>
+<edge source="syahrullah|2016|optimization and prediction of motorcycl" target="sayin|2007|performance and exhaust emissions of a g"/>
+<edge source="syahrullah|2016|optimization and prediction of motorcycl" target="zareei|2013|study and the effects of ignition timing"/>
+<edge source="khurd|2020|scavenging of two stroke petrol engine b" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="teja|2024|a comparative study of methanol gasoline" target="verhelst|2019|methanol as a fuel for internal combusti"/>
+<edge source="teja|2024|a comparative study of methanol gasoline" target="agarwal|2014|combustion"/>
+<edge source="teja|2024|a comparative study of methanol gasoline" target="celik|2011|the use of pure methanol as fuel at high"/>
+<edge source="teja|2024|a comparative study of methanol gasoline" target="liu|2007|study of spark ignition engine fueled wi"/>
+<edge source="duy|2021|real time driving cycle measurements of " target="duc|2018|performance enhancement and emission red"/>
+<edge source="duy|2021|real time driving cycle measurements of " target="dinh|2020|study on performance enhancement and emi"/>
+<edge source="duy|2021|real time driving cycle measurements of " target="duc|2018|study on performance enhancement and emi"/>
+<edge source="duy|2021|real time driving cycle measurements of " target="nguyen|2019|performance and emission characteristics"/>
+<edge source="duy|2021|real time driving cycle measurements of " target="suthisripok|2017|bi fuel system   gasoline lpg in a used "/>
+<edge source="duy|2021|real time driving cycle measurements of " target="chitragar|2016|an experimental study on combustion and "/>
+<edge source="duy|2021|real time driving cycle measurements of " target="pourkhesalian|2010|alternative fuel and gasoline in an si e"/>
+<edge source="duy|2021|real time driving cycle measurements of " target="jahirul|2010|comparative engine performance and emiss"/>
+<edge source="arif|2024|analysis of gasoline engine exhaust emis" target="amin|2016|teknologi motor bensin"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="wu|2004|the influence of air fuel ratio on engin"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="hsieh|2002|engine performance and pollutant emissio"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="vancoillie|2013|the potential of methanol as a fuel for "/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="chen|2019|effects of spark timing and methanol add"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="agarwal|2015|unregulated emissions from a gasohol  e5"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="agarwal|2014|combustion"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="sharma|2019|effect of fuel injection pressure and en"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="celik|2011|the use of pure methanol as fuel at high"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="elfasakhany|2015|investigations on the effects of ethanol"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="pourkhesalian|2010|alternative fuel and gasoline in an si e"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="sarathy|2014|alcohol combustion chemistry"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="gong|2008|combustion of a spark ignition methanol "/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="olah|2005|beyond oil and gas  the methanol economy"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="reed|1973|methanol  a versatile fuel for immediate"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="vancoillie|2012|comparison of the renewable transportati"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="li|2010|effect of injection and ignition timings"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="gong|2011|regulated emissions from a direct inject"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="verhelst|2019|methanol as a fuel for internal combusti"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="yanju|2008|effects of methanol gasoline blends on a"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="abu zaid|2004|effect of methanol addition on the perfo"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="valera|2021|feasibility assessment of methanol fueli" target="balki|2014|the effect of different alcohol fuels on"/>
+<edge source="daemme|2016|the effect of fuel sulfur content on amm" target="chan|1995|comparison of tail pipe emissions from m"/>
+<edge source="bagade|2023|non linear estimator design for air to f" target="nekooei|2017|hybrid fuzzy logic controller in matlab "/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="alvarez|2009|assessing the real world performance of "/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="costagliola|2014|exhaust emissions of volatile organic co"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="dhital|2019|vocs emission characteristics in motorcy"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="fu|2020|the experimental study on transient emis"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="hassani|2016|an assessment of gasoline motorcycle emi"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="iodice|2016|new research assessing the effect of eng"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="kean|2003|effects of vehicle speed and engine load"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="lin|2008|relationships between characteristics of"/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="oswald|2018|technologies to achieve future emission "/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="vasic|2006|comparison of real world emissions from "/>
+<edge source="lin|2023|effects of fuel injection system and exh" target="yang|2012|effects of ethanol blended gasoline on e"/>
+<edge source="cruccolini|2018|experimental assessment of a pressure wa" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="iodice|2015|analytical experimental analysis of last"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="iodice|2013|influence of ethanol gasoline blended fu"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="vasic|2006|comparison of real world emissions from "/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="hamada|2014|an experimental study for performance an"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="iodice|2015|appraisal of pollutant emissions and air"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="prati|2011|influence of driving cycles on euro 3 sc"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="iodice|2013|road transport emission inventory in a r"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="iodice|2015|exhaust emissions of new high performanc"/>
+<edge source="iodice|2016|a numerical experimental approach to ass" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="sulistyo|2023|performance and emission characteristics"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="sharma|2019|effect of fuel injection pressure and en"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="wibowo|2020|the optimization of the relationship bet"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="purwanto|2023|study on the addition of a swirling vane"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="wahyu|2019|effect of cassava biogasoline on fuel co"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="syarifudin|2021|effect methanol"/>
+<edge source="purwanto|2025|optimization of exhaust emissions on fi " target="amin|2016|teknologi motor bensin"/>
+<edge source="rinaldini|2025|preliminary development of a novel 2 str" target="ferrara|2012|an innovative solution for two stroke en"/>
+<edge source="rinaldini|2025|preliminary development of a novel 2 str" target="balduzzi|2015|cfd analysis of the effect of the inject"/>
+<edge source="rinaldini|2025|preliminary development of a novel 2 str" target="scrignoli|2022|development of a combustion system for a"/>
+<edge source="rinaldini|2025|preliminary development of a novel 2 str" target="bosi|2020|experimental analysis on the effects of "/>
+<edge source="rinaldini|2025|preliminary development of a novel 2 str" target="caprioli|2021|design of a novel 2 stroke si engine for"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="triwiyatno|2015|smart controller design of air to fuel r"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="ashok|2016|a review on control system architecture "/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="zareei|2013|study and the effects of ignition timing"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="gong|2019|influence of ignition timing on combusti"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="honek|2015|a low complexity explicit mpc controller"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="karthikeyan|2013|design and fabrication of an electronic "/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="jansri|2012|enhanced model and fuzzy strategy of air"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="nekooei|2017|application of hybrid fuzzy logic contro"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="nekooei|2017|hybrid fuzzy logic controller in matlab "/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="haider|2014|an initial study of pid and fuzzy pid co"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="franceschi|2007|an adaptive delay compensated pid air fu"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="al himyari|2014|review of air fuel ratio prediction and "/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="finding|2004|implementing the practical"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="liu|2010|a fuzzy neural network and application t"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="wu|2019|observer based internal model air fuel r"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="godil|2011|fuzzy logic  a  simple  solution for com"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="buku|2015|pt  astra honda motor"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="meng|2019|adaptive air fuel ratio regulation for p"/>
+<edge source="panjaitan|2020|design of gain scheduled fuzzy pid contr" target="heywood|1988|internal combustion engine fundementals"/>
+<edge source="elango|2023|numerical evaluation of fuel consumption" target="raine|1995|modeling of nitric oxide formation in sp"/>
+<edge source="elango|2023|numerical evaluation of fuel consumption" target="sayin|2007|performance and exhaust emissions of a g"/>
+<edge source="gaitan|2018|mixture formation and combustion evaluat" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="firmansyah|2025|effect of injector timing variations usi" target="sulistyo|2023|performance and emission characteristics"/>
+<edge source="firmansyah|2025|effect of injector timing variations usi" target="syarifudin|2021|effect methanol"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="alvarez|2009|assessing the real world performance of "/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="chan|1995|comparison of tail pipe emissions from m"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="hassani|2016|an assessment of gasoline motorcycle emi"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="hu|2018|travel mode choices in small cities of c"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="kean|2003|effects of vehicle speed and engine load"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="lin|2008|relationships between characteristics of"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="mattrel|2004|voc composition and ozone forming potent"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="tsai|2018|fuel economy and volatile organic compou"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="yang|2012|effects of ethanol blended gasoline on e"/>
+<edge source="dhital|2019|vocs emission characteristics in motorcy" target="yao|2013|emissions of gaseous pollutant from moto"/>
+<edge source="banis|2020|numerical evaluation of idle parameters " target="shankar|2008|advanced port injection solution for mot"/>
+<edge source="oswald|2018|technologies to achieve future emission " target="sogawa|2001|development of the high pressure direct "/>
+<edge source="winkler|2016|characterization of different injection " target="sogawa|2001|development of the high pressure direct "/>
+<edge source="winkler|2016|characterization of different injection " target="winkler|2008|application of low pressure direct injec"/>
+<edge source="winkler|2016|characterization of different injection " target="ferrara|2012|an innovative solution for two stroke en"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="caprioli|2021|design of a novel 2 stroke si engine for"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="toulson|2010|a review of pre chamber initiated jet ig"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="winkler|2008|application of low pressure direct injec"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="balduzzi|2015|development of a low pressure direct inj"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="romani|2015|development of a low pressure direct inj"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="balduzzi|2015|cfd analysis of the effect of the inject"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="romani|2017|fine tuning of a two stoke engine in ful"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="ciampolini|2020|cfd analysis of the fuel air mixture for"/>
+<edge source="scrignoli|2022|development of a combustion system for a" target="bosi|2020|experimental analysis on the effects of "/>
+<edge source="sahu|2024|experimental study on performance and em" target="ozsezen|2011|performance and combustion characteristi"/>
+<edge source="sahu|2024|experimental study on performance and em" target="geng|2015|experimental investigation on the combus"/>
+<edge source="sahu|2024|experimental study on performance and em" target="agarwal|2015|unregulated emissions from a gasohol  e5"/>
+<edge source="sahu|2024|experimental study on performance and em" target="masum|2014|performance and emission analysis of a m"/>
+<edge source="sahu|2024|experimental study on performance and em" target="gravalos|2013|emissions characteristics of spark ignit"/>
+<edge source="sahu|2024|experimental study on performance and em" target="costagliola|2016|performances and emissions of a 4 stroke"/>
+<edge source="katijan|2019|an experimental study for emission of fo" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="katijan|2019|an experimental study for emission of fo" target="hamada|2014|an experimental study for performance an"/>
+<edge source="katijan|2019|an experimental study for emission of fo" target="hassani|2016|an assessment of gasoline motorcycle emi"/>
+<edge source="katijan|2019|an experimental study for emission of fo" target="masum|2014|performance and emission analysis of a m"/>
+<edge source="katijan|2019|an experimental study for emission of fo" target="pulkrabek|2004|engineering fundamentals of the internal"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="hsieh|2002|engine performance and pollutant emissio"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="gravalos|2013|emissions characteristics of spark ignit"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="iodice|2015|exhaust emissions of new high performanc"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="vasic|2006|comparison of real world emissions from "/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="iodice|2015|appraisal of pollutant emissions and air"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="yao|2009|effects of ethanol blended gasoline on a"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="li|2015|exhaust and evaporative emissions from m"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="yang|2012|effects of ethanol blended gasoline on e"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="yao|2013|emissions of gaseous pollutant from moto"/>
+<edge source="costagliola|2016|performances and emissions of a 4 stroke" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="anuar|2016|flow analysis of piston head geometry fo" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="anuar|2016|flow analysis of piston head geometry fo" target="paul|2010|flow field development in a direct injec"/>
+<edge source="suthisripok|2017|bi fuel system   gasoline lpg in a used " target="pulkrabek|2004|engineering fundamentals of the internal"/>
+<edge source="suthisripok|2017|bi fuel system   gasoline lpg in a used " target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="tuan|2022|improving performance and reducing emiss" target="bayraktar|2005|investigating the effects of lpg on spar"/>
+<edge source="tuan|2022|improving performance and reducing emiss" target="duc|2018|study on performance enhancement and emi"/>
+<edge source="tuan|2022|improving performance and reducing emiss" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="albaladejo hernandez|2020|influence of catalyst  exhaust systems a" target="prati|2011|influence of driving cycles on euro 3 sc"/>
+<edge source="albaladejo hernandez|2020|influence of catalyst  exhaust systems a" target="iodice|2015|analytical experimental analysis of last"/>
+<edge source="albaladejo hernandez|2020|influence of catalyst  exhaust systems a" target="iodice|2015|exhaust emissions of new high performanc"/>
+<edge source="albaladejo hernandez|2020|influence of catalyst  exhaust systems a" target="iodice|2016|new research assessing the effect of eng"/>
+<edge source="sakthivel|2017|development of cost effective smart engi" target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="sakthivel|2017|development of cost effective smart engi" target="shankar|2008|advanced port injection solution for mot"/>
+<edge source="adian|2020|comparison of the effect of 10  ethanol " target="heywood|1988|internal combustion engine fundamentals"/>
+<edge source="kiran|2024|experimental investigation on co2 emissi" target="elfasakhany|2015|investigations on the effects of ethanol"/>
+<edge source="van|2022|performance and emissions of motorcycle " target="hsieh|2002|engine performance and pollutant emissio"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="sinaga|2021|study on combustion"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="elfasakhany|2015|investigations on the effects of ethanol"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="anon|2023|gad m  s"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="anon|2019|nguyen x  p"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="iodice|2018|ethanol in gasoline fuel blends  effect "/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="mourad|2019|investigation into si engine performance"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="sakai|2022|relative particle emission tendencies of"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="nugroho|2018|the effect of ethanol on fuel tank corro"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="shetty|2022|in cylinder pressure based combustion an"/>
+<edge source="purwanto|2024|the fuel system modification to strength" target="zhou|2022|impacts of applying ethanol blended gaso"/>
+<edge source="ilyas|2020|improving fuel consumption using electro" target="archer|2001|advanced electronic fuel injection syste"/>
+<edge source="sutiman|2020|simple design of electronics engine mana" target="katijan|2019|an experimental study for emission of fo"/>
+<edge source="savioli|2024|engine mass flow estimation through neur" target="ashok|2016|a review on control system architecture "/>
+<edge source="savioli|2024|engine mass flow estimation through neur" target="meng|2019|adaptive air fuel ratio regulation for p"/>
+<edge source="li|2024|applications of electric heating technol" target="gao|2019|review of thermal management of catalyti"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="ashok|2016|a review on control system architecture "/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="karthikeyan|2013|design and fabrication of an electronic "/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="gong|2019|influence of ignition timing on combusti"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="honek|2015|a low complexity explicit mpc controller"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="jansri|2012|enhanced model and fuzzy strategy of air"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="nekooei|2017|application of hybrid fuzzy logic contro"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="haider|2014|an initial study of pid and fuzzy pid co"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="franceschi|2007|an adaptive delay compensated pid air fu"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="finding|2004|implementing the practical"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="liu|2010|a fuzzy neural network and application t"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="triwiyatno|2015|smart controller design of air to fuel r"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="wu|2019|observer based internal model air fuel r"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="al himyari|2014|review of air fuel ratio prediction and "/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="godil|2011|fuzzy logic  a  simple  solution for com"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="heywood|1988|internal combustion engine fundementals"/>
+<edge source="triwiyatno|2020|design of air fuel ratio control using g" target="buku|2015|pt  astra honda motor"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="chen|2019|effects of spark timing and methanol add"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="chen|2020|parametric study on effects of excess ai"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="bayraktar|2005|investigating the effects of lpg on spar"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="wibowo|2020|the optimization of the relationship bet"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="elfasakhany|2015|investigations on the effects of ethanol"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="shetty|2022|in cylinder pressure based combustion an"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="waluyo|2021|fuel performance for stable homogeneous "/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="mourad|2019|investigation into si engine performance"/>
+<edge source="mokhtar|2025|performance  emissions  and combustion a" target="zhao|2024|comparative study on combustion and emis"/>
+</graph></graphml>

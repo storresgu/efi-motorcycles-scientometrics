@@ -1,0 +1,13 @@
+Database: Scopus (access through Universidad Nacional de Colombia)
+Date of search: 2026-12-10
+Field: Advanced document search
+
+TITLE-ABS-KEY ( ( motorcycle* OR motorbike* OR "two wheeler" OR "two wheelers" OR scooter* ) AND ( "fuel injection" OR "fuel injector" OR "fuel injectors" OR "injection system" OR "electronic injection" OR "engine control unit" OR "electronic control unit" OR ecu ) ) AND PUBYEAR > 2015 AND PUBYEAR < 2026
+
+Filters applied in the results page:
+  Document type: Article, Conference paper, Review
+  Language: English
+
+Records: 140 (exported 2026-12-10, CSV, all information, references included, Excel truncation off)
+Note: the same equation with PUBYEAR > 1999 returned 413 records; the window was limited to 2016-2025
+to keep the corpus near 200 records for manual verification.

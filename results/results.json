@@ -1,0 +1,819 @@
+{
+  "performance": {
+    "n": 139,
+    "year_min": 2016,
+    "year_max": 2025,
+    "annual": {
+      "2016": 17,
+      "2017": 15,
+      "2018": 11,
+      "2019": 7,
+      "2020": 20,
+      "2021": 8,
+      "2022": 9,
+      "2023": 17,
+      "2024": 15,
+      "2025": 20
+    },
+    "citations_by_pub_year": {
+      "2016": 137,
+      "2017": 150,
+      "2018": 109,
+      "2019": 70,
+      "2020": 83,
+      "2021": 31,
+      "2022": 21,
+      "2023": 66,
+      "2024": 38,
+      "2025": 45
+    },
+    "cagr": 0.01822168417139869,
+    "r2_linear": 0.9899426612229381,
+    "r2_exponential": 0.9334873710655307,
+    "peak_year": 2020,
+    "peak_docs": 20,
+    "split_year": 2021,
+    "docs_first_half": 70,
+    "docs_second_half": 69,
+    "total_citations": 750,
+    "mean_citations": 5.39568345323741,
+    "median_citations": 2.0,
+    "uncited": 42,
+    "uncited_share": 0.302158273381295,
+    "h_index": 13,
+    "g_index": 22,
+    "top10_citation_share": 0.5053333333333333,
+    "doc_types": {
+      "Conference paper": 82,
+      "Article": 55,
+      "Review": 2
+    },
+    "languages": {
+      "English": 139
+    },
+    "open_access": 53,
+    "diagnostic_docs": 16,
+    "diagnostic_share": 0.11510791366906475,
+    "diagnostic_cites": 31,
+    "diagnostic_title_docs": 6,
+    "diagnostic_title_list": [
+      {
+        "Year": 2018,
+        "Title": "Fault Identification System for Motor Cycle Using Malfunction Indicator Lamp LED Blinking Frequency Detection on Mobile Device",
+        "Cited by": 0
+      },
+      {
+        "Year": 2017,
+        "Title": "On-Board Diagnostic Related Challenges on Two-Wheelers Related to the Upcoming Bharat Stage VI Emission Standards",
+        "Cited by": 2
+      },
+      {
+        "Year": 2023,
+        "Title": "Improving Reliability of 2 Wheelers Using Predictive Diagnostics",
+        "Cited by": 0
+      },
+      {
+        "Year": 2025,
+        "Title": "A Survey on OBD and UDS-based Diagnostic System for ECU-VCU Communication in Electric Two-Wheelers using UDS",
+        "Cited by": 0
+      },
+      {
+        "Year": 2025,
+        "Title": "Development of student psychomotor skill assessment based on performance in service and maintenance of motorcycles with electronic fuel injection; [Desarrollo de la evaluaci\u00f3n de la habilidad psicomotora estudiantil en funci\u00f3n del desempe\u00f1o en el servicio y mantenimiento de motocicletas con inyecci\u00f3n electr\u00f3nica de combustible]",
+        "Cited by": 0
+      },
+      {
+        "Year": 2020,
+        "Title": "Research on Method of Sensor Fault Detection for OBD-II Compliant Motorcycles Based on Temperature Estimation",
+        "Cited by": 0
+      }
+    ],
+    "diagnostic_list": [
+      {
+        "Year": 2017,
+        "Title": "A New-Concept Gasoline Pump Injector (GPI) for Motorcycle",
+        "Cited by": 1
+      },
+      {
+        "Year": 2022,
+        "Title": "Software Adaptive Method to Determine the Mechanical Stop Limits to Improve the Drivability and Emission Optimization in Two Wheeler",
+        "Cited by": 0
+      },
+      {
+        "Year": 2018,
+        "Title": "Fault Identification System for Motor Cycle Using Malfunction Indicator Lamp LED Blinking Frequency Detection on Mobile Device",
+        "Cited by": 0
+      },
+      {
+        "Year": 2023,
+        "Title": "Design and Implementation of an Embedded Data Acquisition System for Vehicle Vertical Dynamics Analysis",
+        "Cited by": 9
+      },
+      {
+        "Year": 2020,
+        "Title": "Newer generation of scooters: Polychlorinated dibenzo-p-dioxin and dibenzofuran and polychlorinated biphenyl reductions",
+        "Cited by": 6
+      },
+      {
+        "Year": 2017,
+        "Title": "ASIL determination for motorbike's Electronics Throttle Control System (ETCS) mulfunction",
+        "Cited by": 2
+      },
+      {
+        "Year": 2024,
+        "Title": "Development of Digital Learning Simulators to Increase Vocational Students' Prior Knowledge",
+        "Cited by": 4
+      },
+      {
+        "Year": 2023,
+        "Title": "The potentials of retrofitting existing motorcycles with an aftermarket EFI system to suppress exhaust emissions at higher road speeds",
+        "Cited by": 1
+      },
+      {
+        "Year": 2017,
+        "Title": "On-Board Diagnostic Related Challenges on Two-Wheelers Related to the Upcoming Bharat Stage VI Emission Standards",
+        "Cited by": 2
+      },
+      {
+        "Year": 2023,
+        "Title": "Improving Reliability of 2 Wheelers Using Predictive Diagnostics",
+        "Cited by": 0
+      },
+      {
+        "Year": 2017,
+        "Title": "An Analysis of EDR Data in Kawasaki Ninja 300 (EX300) Motorcycles",
+        "Cited by": 4
+      },
+      {
+        "Year": 2025,
+        "Title": "A Review Paper on TCU Implementation for Real-Time Data Collection in Electric Vehicles",
+        "Cited by": 0
+      },
+      {
+        "Year": 2018,
+        "Title": "An Analysis of EDR Data in Kawasaki Ninja ZX-6R and ZX-10R Motorcycles Equipped with ABS (KIBS) and Traction Control (KTRC)",
+        "Cited by": 2
+      },
+      {
+        "Year": 2025,
+        "Title": "A Survey on OBD and UDS-based Diagnostic System for ECU-VCU Communication in Electric Two-Wheelers using UDS",
+        "Cited by": 0
+      },
+      {
+        "Year": 2025,
+        "Title": "Development of student psychomotor skill assessment based on performance in service and maintenance of motorcycles with electronic fuel injection; [Desarrollo de la evaluaci\u00f3n de la habilidad psicomotora estudiantil en funci\u00f3n del desempe\u00f1o en el servicio y mantenimiento de motocicletas con inyecci\u00f3n electr\u00f3nica de combustible]",
+        "Cited by": 0
+      },
+      {
+        "Year": 2020,
+        "Title": "Research on Method of Sensor Fault Detection for OBD-II Compliant Motorcycles Based on Temperature Estimation",
+        "Cited by": 0
+      }
+    ],
+    "with_author_keywords": 83,
+    "excluded": {
+      "2-s2.0-85125478729": "medical article; 'ECU' stands for extensor carpi ulnaris, not electronic control unit"
+    },
+    "by_database": {}
+  },
+  "sources": {
+    "top": {
+      "SAE Technical Papers": 40,
+      "AIP Conference Proceedings": 6,
+      "Journal of Physics: Conference Series": 5,
+      "SAE International Journal of Engines": 5,
+      "E3S Web of Conferences": 3,
+      "Control Engineering Practice": 2,
+      "Energy Procedia": 2,
+      "Aerosol and Air Quality Research": 2,
+      "Energy for Sustainable Development": 2,
+      "7th International Conference on Information Technology, Computer, and Electrical Engineering, ICITACEE 2020 - Proceedings": 2
+    },
+    "bradford_core": [
+      "SAE Technical Papers",
+      "AIP Conference Proceedings",
+      "Journal of Physics: Conference Series"
+    ],
+    "bradford_core_docs": 51,
+    "bradford_core_share": 0.3669064748201439,
+    "n_sources": 79
+  },
+  "most_cited": [
+    {
+      "Authors": "Giechaskiel B.; Vanhanen J.; V\u00e4kev\u00e4 M.; Martini G.",
+      "Title": "Investigation of vehicle exhaust sub-23\u00a0nm particle emissions",
+      "Year": 2017,
+      "Source title": "Aerosol Science and Technology",
+      "Cited by": 94,
+      "DOI": "10.1080/02786826.2017.1286291",
+      "diag": false
+    },
+    {
+      "Authors": "Costagliola M.A.; Prati M.V.; Florio S.; Scorletti P.; Terna D.; Iodice P.; Buono D.; Senatore A.",
+      "Title": "Performances and emissions of a 4-stroke motorcycle fuelled with ethanol/gasoline blends",
+      "Year": 2016,
+      "Source title": "Fuel",
+      "Cited by": 78,
+      "DOI": "10.1016/j.fuel.2016.06.105",
+      "diag": false
+    },
+    {
+      "Authors": "Duc K.N.; Duy V.N.",
+      "Title": "Study on performance enhancement and emission reduction of used fuel-injected motorcycles using bi-fuel gasoline-LPG",
+      "Year": 2018,
+      "Source title": "Energy for Sustainable Development",
+      "Cited by": 44,
+      "DOI": "10.1016/j.esd.2017.12.005",
+      "diag": false
+    },
+    {
+      "Authors": "Dhital N.B.; Yang H.-H.; Wang L.-C.; Hsu Y.-T.; Zhang H.-Y.; Young L.-H.; Lu J.-H.",
+      "Title": "VOCs emission characteristics in motorcycle exhaust with different emission control devices",
+      "Year": 2019,
+      "Source title": "Atmospheric Pollution Research",
+      "Cited by": 39,
+      "DOI": "10.1016/j.apr.2019.04.007",
+      "diag": false
+    },
+    {
+      "Authors": "Vibin V.; Sivraj P.; Vanitha V.",
+      "Title": "Implementation of In-Vehicle and V2V Communication with Basic Safety Message Format",
+      "Year": 2018,
+      "Source title": "Proceedings of the International Conference on Inventive Research in Computing Applications, ICIRCA 2018",
+      "Cited by": 29,
+      "DOI": "10.1109/ICIRCA.2018.8597311",
+      "diag": false
+    },
+    {
+      "Authors": "Duy V.N.; Duc K.N.; Van N.C.",
+      "Title": "Real-time driving cycle measurements of fuel consumption and pollutant emissions of a bi-fuel LPG-gasoline motorcycle",
+      "Year": 2021,
+      "Source title": "Energy Conversion and Management: X",
+      "Cited by": 21,
+      "DOI": "10.1016/j.ecmx.2021.100135",
+      "diag": false
+    },
+    {
+      "Authors": "Mokhtar; Sumarsono D.A.; Agama A.A.; Kurniawan A.; Setiapraja H.",
+      "Title": "Performance, Emissions, and Combustion Analysis of Gasoline-Ethanol-Methanol Blends in a Spark-Ignition Engine",
+      "Year": 2025,
+      "Source title": "Results in Engineering",
+      "Cited by": 21,
+      "DOI": "10.1016/j.rineng.2025.105264",
+      "diag": false
+    },
+    {
+      "Authors": "Purwanto W.; Su J.C.T.; Rochman M.L.; Waluyo B.; Krismadinata; Arif A.",
+      "Title": "Study on the Addition of A Swirling Vane to Spark Ignition Engines Fueled by Gasoline and Gasoline-Ethanol",
+      "Year": 2023,
+      "Source title": "Automotive Experiences",
+      "Cited by": 19,
+      "DOI": "10.31603/ae.7981",
+      "diag": false
+    },
+    {
+      "Authors": "Dinh T.; Nguyen K.; Pham T.; Nguyen V.",
+      "Title": "Study on performance enhancement and emission reduction of used carburetor motorcycles fueled by flex-fuel gasoline-ethanol blends",
+      "Year": 2020,
+      "Source title": "Journal of the Chinese Institute of Engineers, Transactions of the Chinese Institute of Engineers,Series A",
+      "Cited by": 17,
+      "DOI": "10.1080/02533839.2020.1751719",
+      "diag": false
+    },
+    {
+      "Authors": "Zhuang Y.; Qian Y.; Hong G.",
+      "Title": "Lean Burn Performance of a Spark Ignition Engine with an Ethanol-Gasoline Dual Injection System",
+      "Year": 2018,
+      "Source title": "Energy and Fuels",
+      "Cited by": 17,
+      "DOI": "10.1021/acs.energyfuels.7b03028",
+      "diag": false
+    }
+  ],
+  "geography": {
+    "docs_with_country": 139,
+    "top": {
+      "India": 34,
+      "Indonesia": 25,
+      "Germany": 14,
+      "Italy": 12,
+      "Japan": 9,
+      "Vietnam": 8,
+      "Taiwan": 8,
+      "China": 7,
+      "Austria": 6,
+      "United States": 5,
+      "Malaysia": 5,
+      "Spain": 4,
+      "Pakistan": 3,
+      "Brazil": 2,
+      "Poland": 2
+    },
+    "international": 18,
+    "international_share": 0.12949640287769784,
+    "n_countries": 28,
+    "latam": {
+      "Brazil": 2
+    },
+    "colombia": 0,
+    "collab_edges": [
+      [
+        "Germany",
+        "India",
+        2
+      ],
+      [
+        "Taiwan",
+        "Indonesia",
+        2
+      ],
+      [
+        "Germany",
+        "Spain",
+        1
+      ],
+      [
+        "Germany",
+        "Austria",
+        1
+      ],
+      [
+        "Germany",
+        "Japan",
+        1
+      ],
+      [
+        "Germany",
+        "United States",
+        1
+      ],
+      [
+        "India",
+        "Italy",
+        1
+      ],
+      [
+        "India",
+        "Russia",
+        1
+      ],
+      [
+        "India",
+        "United States",
+        1
+      ],
+      [
+        "Italy",
+        "Finland",
+        1
+      ]
+    ]
+  },
+  "authors": {
+    "n_authors": 499,
+    "n_links": 999,
+    "n_components": 109,
+    "main_component_size": 33,
+    "n_communities": 4,
+    "largest_communities": [
+      14,
+      8,
+      7,
+      4
+    ],
+    "density": 0.00804017673902021,
+    "top": [
+      {
+        "author": "Purwanto W.",
+        "documents": 5,
+        "citations": 26,
+        "h_index": 2,
+        "in_main_component": true,
+        "degree": 22,
+        "effective_size": 17.39,
+        "constraint": 0.18,
+        "betweenness": 0.247
+      },
+      {
+        "author": "Arif A.",
+        "documents": 4,
+        "citations": 26,
+        "h_index": 2,
+        "in_main_component": true,
+        "degree": 19,
+        "effective_size": 14.26,
+        "constraint": 0.19,
+        "betweenness": 0.328
+      },
+      {
+        "author": "Wang L.-C.",
+        "documents": 3,
+        "citations": 47,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 14,
+        "effective_size": 9.06,
+        "constraint": 0.27,
+        "betweenness": 0
+      },
+      {
+        "author": "Valera H.",
+        "documents": 3,
+        "citations": 17,
+        "h_index": 3,
+        "in_main_component": false,
+        "degree": 4,
+        "effective_size": 3.0,
+        "constraint": 0.61,
+        "betweenness": 0
+      },
+      {
+        "author": "Kirchberger R.",
+        "documents": 3,
+        "citations": 8,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 8,
+        "effective_size": 5.39,
+        "constraint": 0.35,
+        "betweenness": 0
+      },
+      {
+        "author": "Maksum H.",
+        "documents": 3,
+        "citations": 6,
+        "h_index": 1,
+        "in_main_component": true,
+        "degree": 15,
+        "effective_size": 10.4,
+        "constraint": 0.24,
+        "betweenness": 0.116
+      },
+      {
+        "author": "Schmidt S.",
+        "documents": 3,
+        "citations": 3,
+        "h_index": 1,
+        "in_main_component": false,
+        "degree": 9,
+        "effective_size": 5.91,
+        "constraint": 0.37,
+        "betweenness": 0
+      },
+      {
+        "author": "Iodice P.",
+        "documents": 2,
+        "citations": 82,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 7,
+        "effective_size": 1.75,
+        "constraint": 0.49,
+        "betweenness": 0
+      },
+      {
+        "author": "Senatore A.",
+        "documents": 2,
+        "citations": 82,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 7,
+        "effective_size": 1.75,
+        "constraint": 0.49,
+        "betweenness": 0
+      },
+      {
+        "author": "Duc K.N.",
+        "documents": 2,
+        "citations": 65,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 2,
+        "effective_size": 1.33,
+        "constraint": 1.0,
+        "betweenness": 0
+      },
+      {
+        "author": "Duy V.N.",
+        "documents": 2,
+        "citations": 65,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 2,
+        "effective_size": 1.33,
+        "constraint": 1.0,
+        "betweenness": 0
+      },
+      {
+        "author": "Lu J.-H.",
+        "documents": 2,
+        "citations": 45,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 11,
+        "effective_size": 5.58,
+        "constraint": 0.33,
+        "betweenness": 0
+      },
+      {
+        "author": "Yang H.-H.",
+        "documents": 2,
+        "citations": 45,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 11,
+        "effective_size": 5.58,
+        "constraint": 0.33,
+        "betweenness": 0
+      },
+      {
+        "author": "Agarwal A.K.",
+        "documents": 2,
+        "citations": 15,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 4,
+        "effective_size": 3.12,
+        "constraint": 0.51,
+        "betweenness": 0
+      },
+      {
+        "author": "Agarwal A.",
+        "documents": 2,
+        "citations": 13,
+        "h_index": 2,
+        "in_main_component": false,
+        "degree": 2,
+        "effective_size": 1.0,
+        "constraint": 1.01,
+        "betweenness": 0
+      }
+    ],
+    "authors_one_doc": 447,
+    "community_members": [
+      [
+        "Purwanto W.",
+        "Maksum H.",
+        "Firmansyah M.S.",
+        "Sugiarto T.",
+        "Afgani J.A.",
+        "Fajar M."
+      ],
+      [
+        "Arif A.",
+        "Saputra H.D.",
+        "Setiawan M.Y.",
+        "Fernandez D.",
+        "Kurniawan O.A.",
+        "Liu T.-K."
+      ],
+      [
+        "Milana",
+        "Hidayat N.",
+        "Lapisa R.",
+        "Muslim",
+        "Sardi J.",
+        "Wakhinuddin"
+      ],
+      [
+        "Krismadinata",
+        "Rochman M.L.",
+        "Su J.C.T.",
+        "Waluyo B."
+      ]
+    ],
+    "single_author_docs": 5,
+    "mean_authors_per_doc": 4.0359712230215825
+  },
+  "keywords": {
+    "split_year": 2021,
+    "n_p1": 70,
+    "n_p2": 69,
+    "top": [
+      {
+        "keyword": "electronic control unit",
+        "total": 31,
+        "period_1": 16,
+        "period_2": 15,
+        "per100_p1": 22.857142857142858,
+        "per100_p2": 21.73913043478261
+      },
+      {
+        "keyword": "performance",
+        "total": 21,
+        "period_1": 6,
+        "period_2": 15,
+        "per100_p1": 8.571428571428571,
+        "per100_p2": 21.73913043478261
+      },
+      {
+        "keyword": "electronic fuel injection",
+        "total": 17,
+        "period_1": 12,
+        "period_2": 5,
+        "per100_p1": 17.142857142857142,
+        "per100_p2": 7.246376811594203
+      },
+      {
+        "keyword": "direct injection",
+        "total": 15,
+        "period_1": 9,
+        "period_2": 6,
+        "per100_p1": 12.857142857142858,
+        "per100_p2": 8.695652173913043
+      },
+      {
+        "keyword": "exhaust emission",
+        "total": 14,
+        "period_1": 7,
+        "period_2": 7,
+        "per100_p1": 10.0,
+        "per100_p2": 10.144927536231885
+      },
+      {
+        "keyword": "emission control",
+        "total": 13,
+        "period_1": 6,
+        "period_2": 7,
+        "per100_p1": 8.571428571428571,
+        "per100_p2": 10.144927536231885
+      },
+      {
+        "keyword": "spark ignition engine",
+        "total": 13,
+        "period_1": 5,
+        "period_2": 8,
+        "per100_p1": 7.142857142857143,
+        "per100_p2": 11.594202898550725
+      },
+      {
+        "keyword": "fuel economy",
+        "total": 11,
+        "period_1": 4,
+        "period_2": 7,
+        "per100_p1": 5.714285714285714,
+        "per100_p2": 10.144927536231885
+      },
+      {
+        "keyword": "dynamometer",
+        "total": 11,
+        "period_1": 6,
+        "period_2": 5,
+        "per100_p1": 8.571428571428571,
+        "per100_p2": 7.246376811594203
+      },
+      {
+        "keyword": "combustion",
+        "total": 11,
+        "period_1": 5,
+        "period_2": 6,
+        "per100_p1": 7.142857142857143,
+        "per100_p2": 8.695652173913043
+      },
+      {
+        "keyword": "exhaust system",
+        "total": 10,
+        "period_1": 8,
+        "period_2": 2,
+        "per100_p1": 11.428571428571429,
+        "per100_p2": 2.898550724637681
+      },
+      {
+        "keyword": "port fuel injection",
+        "total": 9,
+        "period_1": 4,
+        "period_2": 5,
+        "per100_p1": 5.714285714285714,
+        "per100_p2": 7.246376811594203
+      },
+      {
+        "keyword": "ignition",
+        "total": 9,
+        "period_1": 4,
+        "period_2": 5,
+        "per100_p1": 5.714285714285714,
+        "per100_p2": 7.246376811594203
+      },
+      {
+        "keyword": "ethanol",
+        "total": 9,
+        "period_1": 5,
+        "period_2": 4,
+        "per100_p1": 7.142857142857143,
+        "per100_p2": 5.797101449275362
+      },
+      {
+        "keyword": "catalytic converter",
+        "total": 8,
+        "period_1": 4,
+        "period_2": 4,
+        "per100_p1": 5.714285714285714,
+        "per100_p2": 5.797101449275362
+      },
+      {
+        "keyword": "nitrogen oxide",
+        "total": 8,
+        "period_1": 2,
+        "period_2": 6,
+        "per100_p1": 2.857142857142857,
+        "per100_p2": 8.695652173913043
+      },
+      {
+        "keyword": "data acquisition",
+        "total": 8,
+        "period_1": 3,
+        "period_2": 5,
+        "per100_p1": 4.285714285714286,
+        "per100_p2": 7.246376811594203
+      },
+      {
+        "keyword": "air-fuel ratio",
+        "total": 7,
+        "period_1": 4,
+        "period_2": 3,
+        "per100_p1": 5.714285714285714,
+        "per100_p2": 4.3478260869565215
+      },
+      {
+        "keyword": "diesel engine",
+        "total": 7,
+        "period_1": 6,
+        "period_2": 1,
+        "per100_p1": 8.571428571428571,
+        "per100_p2": 1.4492753623188406
+      },
+      {
+        "keyword": "carbon dioxide",
+        "total": 7,
+        "period_1": 2,
+        "period_2": 5,
+        "per100_p1": 2.857142857142857,
+        "per100_p2": 7.246376811594203
+      }
+    ],
+    "n_unique": 1178,
+    "clusters": [
+      [
+        "electronic fuel injection",
+        "exhaust emission",
+        "emission control",
+        "fuel economy",
+        "nitrogen oxide",
+        "carburetor",
+        "catalyst",
+        "efficiency"
+      ],
+      [
+        "performance",
+        "dynamometer",
+        "ethanol",
+        "catalytic converter",
+        "alternative fuel",
+        "carbon dioxide",
+        "chassis dynamometer",
+        "methanol"
+      ],
+      [
+        "combustion",
+        "exhaust system",
+        "ignition",
+        "diesel engine",
+        "powertrain",
+        "computational fluid dynamic",
+        "crankshaft",
+        "internal combustion"
+      ],
+      [
+        "electronic control unit",
+        "data acquisition",
+        "air-fuel ratio",
+        "electric vehicle",
+        "wheel",
+        "controller",
+        "electric machine control",
+        "liquefied petroleum gas"
+      ],
+      [
+        "direct injection",
+        "spark ignition engine",
+        "port fuel injection",
+        "air intake",
+        "engine speed",
+        "direct injection technology",
+        "single cylinder"
+      ]
+    ],
+    "diagnostic_keywords": {
+      "fault detection": 3,
+      "on-board diagnostics": 3,
+      "on board diagnostic system": 2,
+      "diagnostic software": 2,
+      "diagnostic service": 2,
+      "unified diagnostic service": 2,
+      "fault identification": 1,
+      "maintenance and inspection": 1,
+      "sensor fault detection": 1,
+      "condition monitoring": 1
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "nodes": 175,
+  "edges": 293,
+  "n_roots": 116,
+  "n_leaves": 48,
+  "root": [
+    {
+      "label": "Heywood J.B. (1988). Internal Combustion Engine Fundamentals",
+      "year": 1988,
+      "in_degree": 17
+    },
+    {
+      "label": "Elfasakhany A. (2015). Investigations on the effects of ethanol\u2013methanol\u2013gasoline blends in a spark-ignition engi",
+      "year": 2015,
+      "in_degree": 5
+    },
+    {
+      "label": "Yang H.H. (2012). Effects of ethanol-blended gasoline on emissions of regulated air pollutants and carbonyls",
+      "year": 2012,
+      "in_degree": 5
+    },
+    {
+      "label": "Verhelst S. (2019). Methanol as a fuel for internal combustion engines",
+      "year": 2019,
+      "in_degree": 4
+    },
+    {
+      "label": "Iodice P. (2016). New Research Assessing the Effect of Engine Operating Conditions on Regulated Emissions of",
+      "year": 2016,
+      "in_degree": 4
+    },
+    {
+      "label": "Ashok B. (2016). A Review on Control System Architecture of a SI Engine Management System",
+      "year": 2016,
+      "in_degree": 4
+    },
+    {
+      "label": "Iodice P. (2015). Exhaust Emissions of New High-Performance Motorcycles in Hot and Cold Conditions",
+      "year": 2015,
+      "in_degree": 4
+    },
+    {
+      "label": "Celik O. (2011). The use of pure methanol as fuel at high compression ratio in a single cylinder gasoline e",
+      "year": 2011,
+      "in_degree": 4
+    },
+    {
+      "label": "Prati M.V. (2011). Influence of driving cycles on Euro 3 scooter emissions and fuel consumption",
+      "year": 2011,
+      "in_degree": 4
+    },
+    {
+      "label": "Vasic A. (2006). Comparison of real-world emissions from two-wheelers and passenger cars",
+      "year": 2006,
+      "in_degree": 4
+    }
+  ],
+  "trunk": [
+    {
+      "label": "Dinh T. (2020). Study on performance enhancement and emission reduction of used carburetor motorcycles fue",
+      "year": 2020,
+      "in_degree": 1
+    },
+    {
+      "label": "Dhital N.B. (2019). VOCs emission characteristics in motorcycle exhaust with different emission control device",
+      "year": 2019,
+      "in_degree": 1
+    },
+    {
+      "label": "Costagliola M.A. (2016). Performances and emissions of a 4-stroke motorcycle fuelled with ethanol/gasoline blends",
+      "year": 2016,
+      "in_degree": 1
+    },
+    {
+      "label": "Duc K.N. (2018). Study on performance enhancement and emission reduction of used fuel-injected motorcycles ",
+      "year": 2018,
+      "in_degree": 4
+    },
+    {
+      "label": "Purwanto W. (2023). Study on the Addition of A Swirling Vane to Spark Ignition Engines Fueled by Gasoline and ",
+      "year": 2023,
+      "in_degree": 1
+    },
+    {
+      "label": "Scrignoli F. (2022). Development of a Combustion System for a New Generation of 2-Stroke Spark Ignition Engines",
+      "year": 2022,
+      "in_degree": 1
+    },
+    {
+      "label": "Agarwal T. (2020). Development of port fuel injected methanol (M85)-fuelled two-wheeler for sustainable trans",
+      "year": 2020,
+      "in_degree": 1
+    },
+    {
+      "label": "Bosi L. (2020). Experimental Analysis on the Effects of Passive Prechambers on a Small 2-Stroke Low-Pressu",
+      "year": 2020,
+      "in_degree": 2
+    },
+    {
+      "label": "Katijan A. (2019). An experimental study for emission of four stroke carbureted and fuel injection motorcycle",
+      "year": 2019,
+      "in_degree": 1
+    },
+    {
+      "label": "Suthisripok T. (2017). Bi-fuel System - Gasoline/LPG in A Used 4-Stroke Motorcycle - Fuel Injection Type",
+      "year": 2017,
+      "in_degree": 1
+    }
+  ],
+  "leaves": [
+    {
+      "label": "Agarwal A. (2023). Methanol (M85) Port-Fuel-Injected Spark Ignition Motorcycle Engine Development - Part 2: D",
+      "year": 2023,
+      "in_degree": 0
+    },
+    {
+      "label": "Valera H. (2021). Feasibility Assessment of Methanol Fueling in Two-Wheeler Engine Using 1-D Simulations",
+      "year": 2021,
+      "in_degree": 0
+    },
+    {
+      "label": "Panjaitan J.H.D. (2020). Design of Gain-Scheduled Fuzzy PID Controller for AFR Control System of SI-Based Motorcycl",
+      "year": 2020,
+      "in_degree": 0
+    },
+    {
+      "label": "Triwiyatno A. (2020). Design of Air-Fuel Ratio Control Using Gain- Scheduled Fuzzy-PID for Small Scooter Engine",
+      "year": 2020,
+      "in_degree": 0
+    },
+    {
+      "label": "Lin S.-L. (2023). Effects of fuel injection system and exhaust gas catalytic treatments on PAH emissions fro",
+      "year": 2023,
+      "in_degree": 0
+    },
+    {
+      "label": "Duy V.N. (2021). Real-time driving cycle measurements of fuel consumption and pollutant emissions of a bi-f",
+      "year": 2021,
+      "in_degree": 0
+    },
+    {
+      "label": "Purwanto W. (2025). Optimization of Exhaust Emissions on FI Motorcycle using Programmable ECU and Ethanol Mixt",
+      "year": 2025,
+      "in_degree": 0
+    },
+    {
+      "label": "Sahu Y. (2024). Experimental Study on Performance and Emissions of BS VI Complaint EFI Motorbike with Oxyg",
+      "year": 2024,
+      "in_degree": 0
+    },
+    {
+      "label": "Purwanto W. (2024). THE FUEL SYSTEM MODIFICATION TO STRENGTHEN ACHIEVEMENT AND THE PROSPECT OF UTILIZING GASOL",
+      "year": 2024,
+      "in_degree": 0
+    },
+    {
+      "label": "Rinaldini C.A. (2025). Preliminary Development of a Novel 2-Stroke Petrol Engine for a Hybrid Sport-Tourer Motorc",
+      "year": 2025,
+      "in_degree": 0
+    },
+    {
+      "label": "Mokhtar (2025). Performance, Emissions, and Combustion Analysis of Gasoline-Ethanol-Methanol Blends in a S",
+      "year": 2025,
+      "in_degree": 0
+    },
+    {
+      "label": "Tien N.D. (2022). Study on improving emission conversion efficiency of three-way catalyst equipped in carbur",
+      "year": 2022,
+      "in_degree": 0
+    },
+    {
+      "label": "Iodice P. (2016). A numerical-experimental approach to assess emission performance of new generation engines",
+      "year": 2016,
+      "in_degree": 0
+    },
+    {
+      "label": "Tuan N.T. (2022). Improving performance and reducing emissions from a gasoline and liquefied petroleum gas b",
+      "year": 2022,
+      "in_degree": 0
+    },
+    {
+      "label": "Chen H.-H. (2020). Newer generation of scooters: Polychlorinated dibenzo-p-dioxin and dibenzofuran and polych",
+      "year": 2020,
+      "in_degree": 0
+    }
+  ],
+  "branches": [
+    {
+      "size": 33,
+      "corpus_docs": 11,
+      "keywords": [
+        "ethanol",
+        "exhaust emission",
+        "alternative fuel",
+        "dynamometer",
+        "electronic control unit",
+        "emission control",
+        "fuel consumption",
+        "liquefied petroleum gas"
+      ],
+      "papers": [
+        "Li K. (2024). Applications of Electric Heating Technology in Vehicle Exhaust Pollution Control",
+        "Sahu Y. (2024). Experimental Study on Performance and Emissions of BS VI Complaint EFI Motorbike with Oxyg",
+        "Tien N.D. (2022). Study on improving emission conversion efficiency of three-way catalyst equipped in carbur",
+        "Van Ga B. (2022). Performance and Emissions of Motorcycle Engine Fueled with LPG-Ethanol by Port Injection",
+        "Duy V.N. (2021). Real-time driving cycle measurements of fuel consumption and pollutant emissions of a bi-f",
+        "Dinh T. (2020). Study on performance enhancement and emission reduction of used carburetor motorcycles fue",
+        "Albaladejo-Hern\u00e1ndez D. (2020). Influence of catalyst, exhaust systems and ECU configurations on the motorcycle pollutant ",
+        "Duc K.N. (2018). Study on performance enhancement and emission reduction of used fuel-injected motorcycles "
+      ],
+      "mean_year": 2020.0
+    },
+    {
+      "size": 28,
+      "corpus_docs": 7,
+      "keywords": [
+        "methanol",
+        "performance",
+        "carbon dioxide",
+        "dynamometer",
+        "alternative fuel",
+        "carbon monoxide",
+        "chassis dynamometer",
+        "combustion"
+      ],
+      "papers": [
+        "Nghia N.T. (2025). Comparative Analysis of Gasoline and Biofuel Impacts on the Performance, Emissions, and We",
+        "Kre\u00df J. (2024). Fuel saving effect and performance of velocity control for modern combustion-powered scoot",
+        "Teja R. (2024). A Comparative Study of Methanol-Gasoline Blends on Performance and Emissions on BS-IV and ",
+        "Agarwal A. (2023). Methanol (M85) Port-Fuel-Injected Spark Ignition Motorcycle Engine Development - Part 2: D",
+        "Pellizzaro Batalha G. (2022). Impacts of methanol blended fuels on emissions and operating performance of two-wheelers",
+        "Valera H. (2021). Feasibility Assessment of Methanol Fueling in Two-Wheeler Engine Using 1-D Simulations",
+        "Agarwal T. (2020). Development of port fuel injected methanol (M85)-fuelled two-wheeler for sustainable trans"
+      ],
+      "mean_year": 2022.7
+    },
+    {
+      "size": 26,
+      "corpus_docs": 8,
+      "keywords": [
+        "performance",
+        "carburetor",
+        "ethanol",
+        "exhaust emission",
+        "alternative energy",
+        "bio ethanol",
+        "bioethanol",
+        "biofuel"
+      ],
+      "papers": [
+        "Mokhtar (2025). Performance, Emissions, and Combustion Analysis of Gasoline-Ethanol-Methanol Blends in a S",
+        "Mateo N.E.R. (2025). Nipa-based bioethanol as a renewable pure engine fuel: A preliminary performance testing a",
+        "Firmansyah M.S. (2025). Effect of Injector Timing Variations Using a Programmable ECU on Exhaust Gas Emissions of ",
+        "Purwanto W. (2025). Optimization of Exhaust Emissions on FI Motorcycle using Programmable ECU and Ethanol Mixt",
+        "Purwanto W. (2024). THE FUEL SYSTEM MODIFICATION TO STRENGTHEN ACHIEVEMENT AND THE PROSPECT OF UTILIZING GASOL",
+        "Kiran Gowda M.R. (2024). Experimental Investigation on CO2 Emission Characteristics of Modified SI-Engine with Dire",
+        "Arif A. (2024). Analysis of Gasoline Engine Exhaust Emissions Using a Hydrocarbon Crack System",
+        "Purwanto W. (2023). Study on the Addition of A Swirling Vane to Spark Ignition Engines Fueled by Gasoline and "
+      ],
+      "mean_year": 2024.4
+    }
+  ],
+  "references_parsed": 2466,
+  "corpus_docs_cited_internally": 14,
+  "corpus_docs_in_tree": 59,
+  "diagnostic_title_docs_in_tree": 0,
+  "diagnostic_title_docs": 6,
+  "diagnostic_any_docs_in_tree": 1,
+  "corpus_docs_with_references": 138
+}

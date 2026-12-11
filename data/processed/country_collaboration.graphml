@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="Germany"/>
+<node id="Spain"/>
+<node id="Austria"/>
+<node id="India"/>
+<node id="Italy"/>
+<node id="Australia"/>
+<node id="China"/>
+<node id="Taiwan"/>
+<node id="United States"/>
+<node id="Japan"/>
+<node id="Indonesia"/>
+<node id="Pakistan"/>
+<node id="United Kingdom"/>
+<node id="Malaysia"/>
+<node id="Poland"/>
+<node id="Finland"/>
+<node id="Czech Republic"/>
+<node id="Vietnam"/>
+<node id="Russia"/>
+<edge source="Germany" target="Spain">
+  <data key="d0">1</data>
+</edge>
+<edge source="Germany" target="Austria">
+  <data key="d0">1</data>
+</edge>
+<edge source="Germany" target="Japan">
+  <data key="d0">1</data>
+</edge>
+<edge source="Germany" target="India">
+  <data key="d0">2</data>
+</edge>
+<edge source="Germany" target="United States">
+  <data key="d0">1</data>
+</edge>
+<edge source="India" target="Italy">
+  <data key="d0">1</data>
+</edge>
+<edge source="India" target="Russia">
+  <data key="d0">1</data>
+</edge>
+<edge source="India" target="United States">
+  <data key="d0">1</data>
+</edge>
+<edge source="Italy" target="Finland">
+  <data key="d0">1</data>
+</edge>
+<edge source="Italy" target="United States">
+  <data key="d0">1</data>
+</edge>
+<edge source="Australia" target="China">
+  <data key="d0">1</data>
+</edge>
+<edge source="China" target="Taiwan">
+  <data key="d0">1</data>
+</edge>
+<edge source="Taiwan" target="United States">
+  <data key="d0">1</data>
+</edge>
+<edge source="Taiwan" target="Indonesia">
+  <data key="d0">2</data>
+</edge>
+<edge source="Pakistan" target="United Kingdom">
+  <data key="d0">1</data>
+</edge>
+<edge source="Pakistan" target="Malaysia">
+  <data key="d0">1</data>
+</edge>
+<edge source="Malaysia" target="Poland">
+  <data key="d0">1</data>
+</edge>
+<edge source="Czech Republic" target="Vietnam">
+  <data key="d0">1</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,1765 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d0" for="node" attr.name="freq" attr.type="long"/>
+<graph edgedefault="undirected"><node id="air intake">
+  <data key="d0">6</data>
+</node>
+<node id="air-fuel ratio">
+  <data key="d0">7</data>
+</node>
+<node id="electronic fuel injection">
+  <data key="d0">17</data>
+</node>
+<node id="carburetor">
+  <data key="d0">7</data>
+</node>
+<node id="catalyst">
+  <data key="d0">6</data>
+</node>
+<node id="catalytic converter">
+  <data key="d0">8</data>
+</node>
+<node id="exhaust gase">
+  <data key="d0">4</data>
+</node>
+<node id="exhaust system">
+  <data key="d0">10</data>
+</node>
+<node id="carbon dioxide">
+  <data key="d0">7</data>
+</node>
+<node id="combustion">
+  <data key="d0">11</data>
+</node>
+<node id="emission control">
+  <data key="d0">13</data>
+</node>
+<node id="fuel economy">
+  <data key="d0">11</data>
+</node>
+<node id="performance">
+  <data key="d0">21</data>
+</node>
+<node id="electronic control unit">
+  <data key="d0">31</data>
+</node>
+<node id="servomechanism">
+  <data key="d0">4</data>
+</node>
+<node id="dynamometer">
+  <data key="d0">11</data>
+</node>
+<node id="efficiency">
+  <data key="d0">6</data>
+</node>
+<node id="computational fluid dynamic">
+  <data key="d0">5</data>
+</node>
+<node id="diesel engine">
+  <data key="d0">7</data>
+</node>
+<node id="ignition">
+  <data key="d0">9</data>
+</node>
+<node id="ignition timing">
+  <data key="d0">4</data>
+</node>
+<node id="internal combustion engine">
+  <data key="d0">5</data>
+</node>
+<node id="calibration">
+  <data key="d0">4</data>
+</node>
+<node id="data acquisition">
+  <data key="d0">8</data>
+</node>
+<node id="chassis dynamometer">
+  <data key="d0">7</data>
+</node>
+<node id="ethanol">
+  <data key="d0">9</data>
+</node>
+<node id="fuel consumption">
+  <data key="d0">6</data>
+</node>
+<node id="fuel purification">
+  <data key="d0">4</data>
+</node>
+<node id="carbon monoxide">
+  <data key="d0">5</data>
+</node>
+<node id="exhaust emission">
+  <data key="d0">14</data>
+</node>
+<node id="methanol">
+  <data key="d0">7</data>
+</node>
+<node id="alternative fuel">
+  <data key="d0">7</data>
+</node>
+<node id="developing countrie">
+  <data key="d0">4</data>
+</node>
+<node id="direct injection">
+  <data key="d0">15</data>
+</node>
+<node id="direct injection technology">
+  <data key="d0">4</data>
+</node>
+<node id="engine speed">
+  <data key="d0">6</data>
+</node>
+<node id="port fuel injection">
+  <data key="d0">9</data>
+</node>
+<node id="spark ignition engine">
+  <data key="d0">13</data>
+</node>
+<node id="engine management system">
+  <data key="d0">4</data>
+</node>
+<node id="single cylinder">
+  <data key="d0">4</data>
+</node>
+<node id="three term control system">
+  <data key="d0">4</data>
+</node>
+<node id="nitrogen oxide">
+  <data key="d0">8</data>
+</node>
+<node id="controller">
+  <data key="d0">5</data>
+</node>
+<node id="oxygen sensor">
+  <data key="d0">4</data>
+</node>
+<node id="oxygen">
+  <data key="d0">4</data>
+</node>
+<node id="mixture">
+  <data key="d0">4</data>
+</node>
+<node id="powertrain">
+  <data key="d0">6</data>
+</node>
+<node id="liquefied petroleum gas">
+  <data key="d0">5</data>
+</node>
+<node id="real time">
+  <data key="d0">4</data>
+</node>
+<node id="wheel">
+  <data key="d0">6</data>
+</node>
+<node id="electric machine control">
+  <data key="d0">5</data>
+</node>
+<node id="internal combustion">
+  <data key="d0">5</data>
+</node>
+<node id="crankshaft">
+  <data key="d0">5</data>
+</node>
+<node id="performance and emission">
+  <data key="d0">5</data>
+</node>
+<node id="electric vehicle">
+  <data key="d0">6</data>
+</node>
+<node id="automobile engine">
+  <data key="d0">4</data>
+</node>
+<edge source="air intake" target="air-fuel ratio">
+  <data key="d1">2</data>
+</edge>
+<edge source="air intake" target="electronic fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="computational fluid dynamic">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="diesel engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="exhaust system">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="direct injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="air intake" target="direct injection technology">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="performance">
+  <data key="d1">2</data>
+</edge>
+<edge source="air intake" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="fuel purification">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="air intake" target="single cylinder">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="electronic fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="data acquisition">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="performance">
+  <data key="d1">2</data>
+</edge>
+<edge source="air-fuel ratio" target="controller">
+  <data key="d1">2</data>
+</edge>
+<edge source="air-fuel ratio" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="three term control system">
+  <data key="d1">2</data>
+</edge>
+<edge source="air-fuel ratio" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="chassis dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="air-fuel ratio" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="carbon dioxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="ignition">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="ignition timing">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="internal combustion engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="chassis dynamometer">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="dynamometer">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="exhaust emission">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="fuel purification">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="performance">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="catalyst">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="catalytic converter">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="nitrogen oxide">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="fuel consumption">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="emission control">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="exhaust system">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="oxygen sensor">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic fuel injection" target="carburetor">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic fuel injection" target="combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="efficiency">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="fuel economy">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic fuel injection" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="catalyst">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="catalytic converter">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="exhaust gase">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="exhaust system">
+  <data key="d1">2</data>
+</edge>
+<edge source="carburetor" target="alternative fuel">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="developing countrie">
+  <data key="d1">2</data>
+</edge>
+<edge source="carburetor" target="emission control">
+  <data key="d1">2</data>
+</edge>
+<edge source="carburetor" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="carburetor" target="performance">
+  <data key="d1">3</data>
+</edge>
+<edge source="carburetor" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="efficiency">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="fuel economy">
+  <data key="d1">1</data>
+</edge>
+<edge source="carburetor" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="catalytic converter">
+  <data key="d1">3</data>
+</edge>
+<edge source="catalyst" target="exhaust gase">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalyst" target="exhaust system">
+  <data key="d1">3</data>
+</edge>
+<edge source="catalyst" target="carbon dioxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="nitrogen oxide">
+  <data key="d1">4</data>
+</edge>
+<edge source="catalyst" target="emission control">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalyst" target="oxygen sensor">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalyst" target="carbon monoxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalyst" target="oxygen">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalyst" target="calibration">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="efficiency">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="fuel economy">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalyst" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="exhaust gase">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="exhaust system">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="carbon dioxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="nitrogen oxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="chassis dynamometer">
+  <data key="d1">3</data>
+</edge>
+<edge source="catalytic converter" target="dynamometer">
+  <data key="d1">3</data>
+</edge>
+<edge source="catalytic converter" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="emission control">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="performance">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="servomechanism">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="diesel engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="direct injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="catalytic converter" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="catalytic converter" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="exhaust system">
+  <data key="d1">3</data>
+</edge>
+<edge source="exhaust gase" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="calibration">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="chassis dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust gase" target="performance">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="computational fluid dynamic">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="diesel engine">
+  <data key="d1">4</data>
+</edge>
+<edge source="exhaust system" target="emission control">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="oxygen sensor">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="combustion">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="crankshaft">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="direct injection">
+  <data key="d1">3</data>
+</edge>
+<edge source="exhaust system" target="fuel economy">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="internal combustion">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="mixture">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust system" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="calibration">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust system" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="emission control">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="fuel economy">
+  <data key="d1">3</data>
+</edge>
+<edge source="carbon dioxide" target="performance">
+  <data key="d1">3</data>
+</edge>
+<edge source="carbon dioxide" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="ignition timing">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="internal combustion engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="nitrogen oxide">
+  <data key="d1">3</data>
+</edge>
+<edge source="carbon dioxide" target="alternative fuel">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="dynamometer">
+  <data key="d1">3</data>
+</edge>
+<edge source="carbon dioxide" target="methanol">
+  <data key="d1">2</data>
+</edge>
+<edge source="carbon dioxide" target="performance and emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="carbon dioxide" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="carbon monoxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="chassis dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="electronic control unit">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="servomechanism">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon dioxide" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="emission control">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="fuel economy">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="performance">
+  <data key="d1">3</data>
+</edge>
+<edge source="combustion" target="efficiency">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="nitrogen oxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="oxygen">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="ethanol">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="electric machine control">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="electronic control unit">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="internal combustion">
+  <data key="d1">3</data>
+</edge>
+<edge source="combustion" target="internal combustion engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="computational fluid dynamic">
+  <data key="d1">3</data>
+</edge>
+<edge source="combustion" target="crankshaft">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="diesel engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="spark ignition engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="combustion" target="alternative fuel">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="combustion" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="fuel economy">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="performance">
+  <data key="d1">3</data>
+</edge>
+<edge source="emission control" target="chassis dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="diesel engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="ethanol">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="fuel consumption">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="fuel purification">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="alternative fuel">
+  <data key="d1">3</data>
+</edge>
+<edge source="emission control" target="developing countrie">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="exhaust emission">
+  <data key="d1">3</data>
+</edge>
+<edge source="emission control" target="nitrogen oxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="oxygen sensor">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="electronic control unit">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="liquefied petroleum gas">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="emission control" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="emission control" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="performance">
+  <data key="d1">3</data>
+</edge>
+<edge source="fuel economy" target="computational fluid dynamic">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="diesel engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="direct injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel economy" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="liquefied petroleum gas">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel economy" target="performance and emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel economy" target="real time">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="wheel">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="direct injection technology">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="spark ignition engine">
+  <data key="d1">3</data>
+</edge>
+<edge source="fuel economy" target="nitrogen oxide">
+  <data key="d1">3</data>
+</edge>
+<edge source="fuel economy" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="oxygen">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel economy" target="single cylinder">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="alternative fuel">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="efficiency">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel economy" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel economy" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="calibration">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="data acquisition">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="ignition timing">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="performance" target="chassis dynamometer">
+  <data key="d1">4</data>
+</edge>
+<edge source="performance" target="dynamometer">
+  <data key="d1">5</data>
+</edge>
+<edge source="performance" target="electronic control unit">
+  <data key="d1">4</data>
+</edge>
+<edge source="performance" target="exhaust emission">
+  <data key="d1">4</data>
+</edge>
+<edge source="performance" target="fuel purification">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="methanol">
+  <data key="d1">4</data>
+</edge>
+<edge source="performance" target="alternative fuel">
+  <data key="d1">3</data>
+</edge>
+<edge source="performance" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="ethanol">
+  <data key="d1">3</data>
+</edge>
+<edge source="performance" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="computational fluid dynamic">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="efficiency">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="servomechanism">
+  <data key="d1">2</data>
+</edge>
+<edge source="performance" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="performance" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="servomechanism">
+  <data key="d1">4</data>
+</edge>
+<edge source="electronic control unit" target="carbon monoxide">
+  <data key="d1">4</data>
+</edge>
+<edge source="electronic control unit" target="chassis dynamometer">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="dynamometer">
+  <data key="d1">4</data>
+</edge>
+<edge source="electronic control unit" target="exhaust emission">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="fuel purification">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="methanol">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="three term control system">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="diesel engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="liquefied petroleum gas">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="electric machine control">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="internal combustion engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="alternative fuel">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="ignition">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="spark ignition engine">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="crankshaft">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="automobile engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="controller">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="wheel">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="computational fluid dynamic">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="ignition timing">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="data acquisition">
+  <data key="d1">3</data>
+</edge>
+<edge source="electronic control unit" target="electric vehicle">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="calibration">
+  <data key="d1">2</data>
+</edge>
+<edge source="electronic control unit" target="efficiency">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="direct injection technology">
+  <data key="d1">1</data>
+</edge>
+<edge source="electronic control unit" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="carbon monoxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="chassis dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="spark ignition engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="servomechanism" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="direct injection technology">
+  <data key="d1">1</data>
+</edge>
+<edge source="servomechanism" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="efficiency">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="chassis dynamometer">
+  <data key="d1">6</data>
+</edge>
+<edge source="dynamometer" target="diesel engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="ethanol">
+  <data key="d1">3</data>
+</edge>
+<edge source="dynamometer" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="fuel purification">
+  <data key="d1">2</data>
+</edge>
+<edge source="dynamometer" target="carbon monoxide">
+  <data key="d1">3</data>
+</edge>
+<edge source="dynamometer" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="methanol">
+  <data key="d1">3</data>
+</edge>
+<edge source="dynamometer" target="alternative fuel">
+  <data key="d1">2</data>
+</edge>
+<edge source="dynamometer" target="performance and emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="dynamometer" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="dynamometer" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="nitrogen oxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="efficiency" target="oxygen">
+  <data key="d1">2</data>
+</edge>
+<edge source="efficiency" target="computational fluid dynamic">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="calibration">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="efficiency" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="diesel engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="computational fluid dynamic" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="internal combustion engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="computational fluid dynamic" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="chassis dynamometer">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="fuel consumption">
+  <data key="d1">2</data>
+</edge>
+<edge source="diesel engine" target="fuel purification">
+  <data key="d1">2</data>
+</edge>
+<edge source="diesel engine" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="diesel engine" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="direct injection">
+  <data key="d1">3</data>
+</edge>
+<edge source="diesel engine" target="mixture">
+  <data key="d1">2</data>
+</edge>
+<edge source="diesel engine" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="ignition">
+  <data key="d1">1</data>
+</edge>
+<edge source="diesel engine" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="ignition timing">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="internal combustion engine">
+  <data key="d1">3</data>
+</edge>
+<edge source="ignition" target="direct injection">
+  <data key="d1">3</data>
+</edge>
+<edge source="ignition" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="powertrain">
+  <data key="d1">2</data>
+</edge>
+<edge source="ignition" target="alternative fuel">
+  <data key="d1">2</data>
+</edge>
+<edge source="ignition" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="ignition" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="spark ignition engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="ignition" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="direct injection technology">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition timing" target="internal combustion engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition timing" target="calibration">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition timing" target="data acquisition">
+  <data key="d1">1</data>
+</edge>
+<edge source="ignition timing" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="internal combustion engine" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="internal combustion engine" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="internal combustion engine" target="powertrain">
+  <data key="d1">2</data>
+</edge>
+<edge source="internal combustion engine" target="electric machine control">
+  <data key="d1">1</data>
+</edge>
+<edge source="internal combustion engine" target="internal combustion">
+  <data key="d1">3</data>
+</edge>
+<edge source="internal combustion engine" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="internal combustion engine" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="internal combustion engine" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="calibration" target="data acquisition">
+  <data key="d1">1</data>
+</edge>
+<edge source="calibration" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="calibration" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="calibration" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="data acquisition" target="controller">
+  <data key="d1">1</data>
+</edge>
+<edge source="data acquisition" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="data acquisition" target="wheel">
+  <data key="d1">2</data>
+</edge>
+<edge source="data acquisition" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="chassis dynamometer" target="ethanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="chassis dynamometer" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="chassis dynamometer" target="fuel purification">
+  <data key="d1">2</data>
+</edge>
+<edge source="chassis dynamometer" target="carbon monoxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="chassis dynamometer" target="exhaust emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="chassis dynamometer" target="methanol">
+  <data key="d1">2</data>
+</edge>
+<edge source="chassis dynamometer" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="chassis dynamometer" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="fuel consumption">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="fuel purification">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="alternative fuel">
+  <data key="d1">3</data>
+</edge>
+<edge source="ethanol" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="ethanol" target="direct injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="ethanol" target="single cylinder">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="performance and emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="ethanol" target="carbon monoxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="ethanol" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel consumption" target="fuel purification">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel consumption" target="engine speed">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel consumption" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="fuel consumption" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel consumption" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel consumption" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel consumption" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel purification" target="carbon monoxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel purification" target="exhaust emission">
+  <data key="d1">3</data>
+</edge>
+<edge source="fuel purification" target="methanol">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel purification" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel purification" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel purification" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="fuel purification" target="single cylinder">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon monoxide" target="exhaust emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="carbon monoxide" target="methanol">
+  <data key="d1">3</data>
+</edge>
+<edge source="carbon monoxide" target="alternative fuel">
+  <data key="d1">2</data>
+</edge>
+<edge source="carbon monoxide" target="spark ignition engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="carbon monoxide" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon monoxide" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="carbon monoxide" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="methanol">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust emission" target="alternative fuel">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="liquefied petroleum gas">
+  <data key="d1">2</data>
+</edge>
+<edge source="exhaust emission" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="real time">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="wheel">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="oxygen sensor">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="direct injection">
+  <data key="d1">4</data>
+</edge>
+<edge source="exhaust emission" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="single cylinder">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="exhaust emission" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="methanol" target="nitrogen oxide">
+  <data key="d1">2</data>
+</edge>
+<edge source="methanol" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="methanol" target="alternative fuel">
+  <data key="d1">3</data>
+</edge>
+<edge source="methanol" target="spark ignition engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="methanol" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="methanol" target="developing countrie">
+  <data key="d1">1</data>
+</edge>
+<edge source="methanol" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="methanol" target="direct injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="alternative fuel" target="developing countrie">
+  <data key="d1">2</data>
+</edge>
+<edge source="alternative fuel" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="alternative fuel" target="performance and emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="alternative fuel" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="alternative fuel" target="port fuel injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="alternative fuel" target="liquefied petroleum gas">
+  <data key="d1">2</data>
+</edge>
+<edge source="developing countrie" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="developing countrie" target="port fuel injection">
+  <data key="d1">1</data>
+</edge>
+<edge source="developing countrie" target="spark ignition engine">
+  <data key="d1">1</data>
+</edge>
+<edge source="direct injection" target="direct injection technology">
+  <data key="d1">4</data>
+</edge>
+<edge source="direct injection" target="engine speed">
+  <data key="d1">3</data>
+</edge>
+<edge source="direct injection" target="port fuel injection">
+  <data key="d1">3</data>
+</edge>
+<edge source="direct injection" target="spark ignition engine">
+  <data key="d1">4</data>
+</edge>
+<edge source="direct injection" target="single cylinder">
+  <data key="d1">3</data>
+</edge>
+<edge source="direct injection" target="mixture">
+  <data key="d1">2</data>
+</edge>
+<edge source="direct injection" target="powertrain">
+  <data key="d1">2</data>
+</edge>
+<edge source="direct injection" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="direct injection" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="direct injection" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="direct injection technology" target="engine speed">
+  <data key="d1">3</data>
+</edge>
+<edge source="direct injection technology" target="port fuel injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="direct injection technology" target="spark ignition engine">
+  <data key="d1">3</data>
+</edge>
+<edge source="engine speed" target="port fuel injection">
+  <data key="d1">2</data>
+</edge>
+<edge source="engine speed" target="spark ignition engine">
+  <data key="d1">3</data>
+</edge>
+<edge source="engine speed" target="controller">
+  <data key="d1">1</data>
+</edge>
+<edge source="engine speed" target="three term control system">
+  <data key="d1">1</data>
+</edge>
+<edge source="port fuel injection" target="spark ignition engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="port fuel injection" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="port fuel injection" target="nitrogen oxide">
+  <data key="d1">1</data>
+</edge>
+<edge source="port fuel injection" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="port fuel injection" target="liquefied petroleum gas">
+  <data key="d1">1</data>
+</edge>
+<edge source="port fuel injection" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="spark ignition engine" target="engine management system">
+  <data key="d1">1</data>
+</edge>
+<edge source="spark ignition engine" target="controller">
+  <data key="d1">1</data>
+</edge>
+<edge source="spark ignition engine" target="three term control system">
+  <data key="d1">1</data>
+</edge>
+<edge source="spark ignition engine" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="spark ignition engine" target="single cylinder">
+  <data key="d1">1</data>
+</edge>
+<edge source="engine management system" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="single cylinder" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="single cylinder" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="three term control system" target="controller">
+  <data key="d1">3</data>
+</edge>
+<edge source="three term control system" target="wheel">
+  <data key="d1">1</data>
+</edge>
+<edge source="nitrogen oxide" target="oxygen sensor">
+  <data key="d1">2</data>
+</edge>
+<edge source="nitrogen oxide" target="oxygen">
+  <data key="d1">4</data>
+</edge>
+<edge source="nitrogen oxide" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="nitrogen oxide" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="controller" target="wheel">
+  <data key="d1">1</data>
+</edge>
+<edge source="controller" target="electric machine control">
+  <data key="d1">1</data>
+</edge>
+<edge source="controller" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="oxygen sensor" target="oxygen">
+  <data key="d1">1</data>
+</edge>
+<edge source="oxygen sensor" target="mixture">
+  <data key="d1">1</data>
+</edge>
+<edge source="oxygen" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="mixture" target="powertrain">
+  <data key="d1">1</data>
+</edge>
+<edge source="mixture" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="powertrain" target="automobile engine">
+  <data key="d1">3</data>
+</edge>
+<edge source="powertrain" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="powertrain" target="internal combustion">
+  <data key="d1">2</data>
+</edge>
+<edge source="liquefied petroleum gas" target="electric machine control">
+  <data key="d1">1</data>
+</edge>
+<edge source="liquefied petroleum gas" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="liquefied petroleum gas" target="performance and emission">
+  <data key="d1">2</data>
+</edge>
+<edge source="liquefied petroleum gas" target="real time">
+  <data key="d1">1</data>
+</edge>
+<edge source="liquefied petroleum gas" target="wheel">
+  <data key="d1">1</data>
+</edge>
+<edge source="real time" target="wheel">
+  <data key="d1">3</data>
+</edge>
+<edge source="real time" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="real time" target="electric machine control">
+  <data key="d1">1</data>
+</edge>
+<edge source="real time" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="wheel" target="performance and emission">
+  <data key="d1">1</data>
+</edge>
+<edge source="wheel" target="electric machine control">
+  <data key="d1">1</data>
+</edge>
+<edge source="wheel" target="electric vehicle">
+  <data key="d1">1</data>
+</edge>
+<edge source="electric machine control" target="internal combustion">
+  <data key="d1">1</data>
+</edge>
+<edge source="electric machine control" target="electric vehicle">
+  <data key="d1">3</data>
+</edge>
+<edge source="internal combustion" target="automobile engine">
+  <data key="d1">2</data>
+</edge>
+<edge source="internal combustion" target="crankshaft">
+  <data key="d1">1</data>
+</edge>
+<edge source="crankshaft" target="automobile engine">
+  <data key="d1">1</data>
+</edge>
+</graph></graphml>

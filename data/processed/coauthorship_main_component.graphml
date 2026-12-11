@@ -1,0 +1,414 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="Fernandez D."/>
+<node id="Khopipah S."/>
+<node id="Wirdianto E."/>
+<node id="Sardi J."/>
+<node id="Purwanto W."/>
+<node id="Liu T.-K."/>
+<node id="Firmansyah M.S."/>
+<node id="Nasir M."/>
+<node id="Lapisa R."/>
+<node id="Afgani J.A."/>
+<node id="Kurniawan O.A."/>
+<node id="Su J.C.T."/>
+<node id="Milana"/>
+<node id="Hidayat N."/>
+<node id="Refdinal"/>
+<node id="Muslim"/>
+<node id="Waluyo B."/>
+<node id="Arif A."/>
+<node id="Setiawan M.Y."/>
+<node id="Febriansyah I."/>
+<node id="Sugiarto T."/>
+<node id="Maksum H."/>
+<node id="Fajar M."/>
+<node id="Rizal F."/>
+<node id="Rochman M.L."/>
+<node id="Wagino"/>
+<node id="Putra D.S."/>
+<node id="Krismadinata"/>
+<node id="Wakhinuddin"/>
+<node id="Giatman M."/>
+<node id="Gunawan A."/>
+<node id="Saputra H.D."/>
+<node id="Saputra R."/>
+<edge source="Fernandez D." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fernandez D." target="Kurniawan O.A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fernandez D." target="Milana">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fernandez D." target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fernandez D." target="Setiawan M.Y.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fernandez D." target="Wagino">
+  <data key="d0">1</data>
+</edge>
+<edge source="Khopipah S." target="Afgani J.A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Khopipah S." target="Febriansyah I.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Khopipah S." target="Firmansyah M.S.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Khopipah S." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Khopipah S." target="Purwanto W.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Khopipah S." target="Saputra R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wirdianto E." target="Hidayat N.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wirdianto E." target="Lapisa R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wirdianto E." target="Milana">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wirdianto E." target="Muslim">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wirdianto E." target="Sardi J.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wirdianto E." target="Wakhinuddin">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sardi J." target="Hidayat N.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sardi J." target="Lapisa R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sardi J." target="Milana">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sardi J." target="Muslim">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sardi J." target="Wakhinuddin">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Arif A.">
+  <data key="d0">3</data>
+</edge>
+<edge source="Purwanto W." target="Krismadinata">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Rochman M.L.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Su J.C.T.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Waluyo B.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Fajar M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Firmansyah M.S.">
+  <data key="d0">2</data>
+</edge>
+<edge source="Purwanto W." target="Gunawan A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Putra D.S.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Sugiarto T.">
+  <data key="d0">2</data>
+</edge>
+<edge source="Purwanto W." target="Afgani J.A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Febriansyah I.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Maksum H.">
+  <data key="d0">3</data>
+</edge>
+<edge source="Purwanto W." target="Saputra R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Liu T.-K.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Nasir M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Setiawan M.Y.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Giatman M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Refdinal">
+  <data key="d0">1</data>
+</edge>
+<edge source="Purwanto W." target="Rizal F.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Liu T.-K." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Liu T.-K." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Liu T.-K." target="Nasir M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Liu T.-K." target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Liu T.-K." target="Setiawan M.Y.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Fajar M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Gunawan A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Putra D.S.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Sugiarto T.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Afgani J.A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Febriansyah I.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Firmansyah M.S." target="Saputra R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Nasir M." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Nasir M." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Nasir M." target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Nasir M." target="Setiawan M.Y.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Lapisa R." target="Hidayat N.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Lapisa R." target="Milana">
+  <data key="d0">1</data>
+</edge>
+<edge source="Lapisa R." target="Muslim">
+  <data key="d0">1</data>
+</edge>
+<edge source="Lapisa R." target="Wakhinuddin">
+  <data key="d0">1</data>
+</edge>
+<edge source="Afgani J.A." target="Febriansyah I.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Afgani J.A." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Afgani J.A." target="Saputra R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Kurniawan O.A." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Kurniawan O.A." target="Milana">
+  <data key="d0">1</data>
+</edge>
+<edge source="Kurniawan O.A." target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Kurniawan O.A." target="Setiawan M.Y.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Kurniawan O.A." target="Wagino">
+  <data key="d0">1</data>
+</edge>
+<edge source="Su J.C.T." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Su J.C.T." target="Krismadinata">
+  <data key="d0">1</data>
+</edge>
+<edge source="Su J.C.T." target="Rochman M.L.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Su J.C.T." target="Waluyo B.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Setiawan M.Y.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Wagino">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Hidayat N.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Muslim">
+  <data key="d0">1</data>
+</edge>
+<edge source="Milana" target="Wakhinuddin">
+  <data key="d0">1</data>
+</edge>
+<edge source="Hidayat N." target="Muslim">
+  <data key="d0">1</data>
+</edge>
+<edge source="Hidayat N." target="Wakhinuddin">
+  <data key="d0">1</data>
+</edge>
+<edge source="Refdinal" target="Giatman M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Refdinal" target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Refdinal" target="Rizal F.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Refdinal" target="Sugiarto T.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Muslim" target="Wakhinuddin">
+  <data key="d0">1</data>
+</edge>
+<edge source="Waluyo B." target="Arif A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Waluyo B." target="Krismadinata">
+  <data key="d0">1</data>
+</edge>
+<edge source="Waluyo B." target="Rochman M.L.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Krismadinata">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Rochman M.L.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Saputra H.D.">
+  <data key="d0">2</data>
+</edge>
+<edge source="Arif A." target="Setiawan M.Y.">
+  <data key="d0">2</data>
+</edge>
+<edge source="Arif A." target="Wagino">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Fajar M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Gunawan A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Putra D.S.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Sugiarto T.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Arif A." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Setiawan M.Y." target="Saputra H.D.">
+  <data key="d0">2</data>
+</edge>
+<edge source="Setiawan M.Y." target="Wagino">
+  <data key="d0">1</data>
+</edge>
+<edge source="Setiawan M.Y." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Febriansyah I." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Febriansyah I." target="Saputra R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sugiarto T." target="Fajar M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sugiarto T." target="Gunawan A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sugiarto T." target="Putra D.S.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sugiarto T." target="Giatman M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sugiarto T." target="Maksum H.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Sugiarto T." target="Rizal F.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Maksum H." target="Saputra R.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Maksum H." target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Maksum H." target="Giatman M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Maksum H." target="Rizal F.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fajar M." target="Gunawan A.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Fajar M." target="Putra D.S.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Rizal F." target="Giatman M.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Rochman M.L." target="Krismadinata">
+  <data key="d0">1</data>
+</edge>
+<edge source="Wagino" target="Saputra H.D.">
+  <data key="d0">1</data>
+</edge>
+<edge source="Putra D.S." target="Gunawan A.">
+  <data key="d0">1</data>
+</edge>
+</graph></graphml>
