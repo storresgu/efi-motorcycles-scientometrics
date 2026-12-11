@@ -1,7 +1,7 @@
 # Electronic fuel injection in motorcycles: a scientometric analysis (Scopus, 2016–2025)
 
 Data and code for the article *Electronic fuel injection in motorcycles: a scientometric analysis of
-the scientific output (2016–2025) and its gaps for technical diagnostics*.
+the scientific output and its gaps for technical diagnostics*.
 
 ## Data
 - `data/raw/scopus.csv` — Scopus export (CSV, all fields, including cited references), 140 records.
