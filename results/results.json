@@ -52,15 +52,20 @@
       "English": 139
     },
     "open_access": 53,
-    "diagnostic_docs": 16,
-    "diagnostic_share": 0.11510791366906475,
-    "diagnostic_cites": 31,
-    "diagnostic_title_docs": 6,
+    "diagnostic_docs": 17,
+    "diagnostic_share": 0.1223021582733813,
+    "diagnostic_cites": 38,
+    "diagnostic_title_docs": 7,
     "diagnostic_title_list": [
       {
         "Year": 2018,
         "Title": "Fault Identification System for Motor Cycle Using Malfunction Indicator Lamp LED Blinking Frequency Detection on Mobile Device",
         "Cited by": 0
+      },
+      {
+        "Year": 2023,
+        "Title": "The Impact of the Modernization of the Ignition and Injection System in the Dniepr MT 11 Motorcycle on the Frequency of Service Operations",
+        "Cited by": 7
       },
       {
         "Year": 2017,
@@ -128,6 +133,11 @@
         "Year": 2023,
         "Title": "The potentials of retrofitting existing motorcycles with an aftermarket EFI system to suppress exhaust emissions at higher road speeds",
         "Cited by": 1
+      },
+      {
+        "Year": 2023,
+        "Title": "The Impact of the Modernization of the Ignition and Injection System in the Dniepr MT 11 Motorcycle on the Frequency of Service Operations",
+        "Cited by": 7
       },
       {
         "Year": 2017,

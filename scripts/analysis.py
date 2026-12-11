@@ -26,7 +26,7 @@ RES = ROOT / "results"
 # Terms used to flag documents that deal with diagnosis, faults or maintenance
 DIAG_PATTERN = re.compile(
     r"\b(diagnos\w*|fault\w*|failure\w*|malfunction\w*|troubleshoot\w*|maintenance|"
-    r"fault code\w*|DTC|OBD|on-board diagnos\w*|condition monitoring)\b",
+    r"fault code\w*|DTC|OBD|on-board diagnos\w*|condition monitoring|servicing|service operations?)\b",
     re.I,
 )
 
